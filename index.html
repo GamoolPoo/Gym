@@ -1,0 +1,2389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 홈화면 바로가기 아이콘 (기존 아이콘 메타데이터 유지) -->
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="근성장 루틴" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2MzY2ZjEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzNzMwYTMiLz48L2xpbmVhckdyYWRpZW50Pgo8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciIGN4PSIwLjMiIGN5PSIwLjIiIHI9IjAuOCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD4KPC9kZWZzPgo8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNiZykiLz4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZ2xvdykiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDI2Mikgcm90YXRlKC00MCkiPgo8cmVjdCB4PSItNiIgeT0iLTE2IiB3aWR0aD0iMTIiIGhlaWdodD0iMCIgZmlsbD0ibm9uZSIvPgo8cmVjdCB4PSItMTQ2IiB5PSItMTUiIHdpZHRoPSIyOTIiIGhlaWdodD0iMzAiIHJ4PSIxNSIgZmlsbD0iI2UwZTdmZiIvPgo8cmVjdCB4PSItMTI4IiB5PSItNzYiIHdpZHRoPSIzOCIgaGVpZ2h0PSIxNTIiIHJ4PSIxMyIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB4PSI5MCIgeT0iLTc2IiB3aWR0aD0iMzgiIGhlaWdodD0iMTUyIiByeD0iMTMiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3QgeD0iLTE2NCIgeT0iLTUyIiB3aWR0aD0iMzIiIGhlaWdodD0iMTA0IiByeD0iMTEiIGZpbGw9IiMzNGQzOTkiLz4KPHJlY3QgeD0iMTMyIiB5PSItNTIiIHdpZHRoPSIzMiIgaGVpZ2h0PSIxMDQiIHJ4PSIxMSIgZmlsbD0iIzM0ZDM5OSIvPgo8L2c+Cjwvc3ZnPg==" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIuq3vOyEseyepSDro6jti7QgJiDsmrTrj5kg6riw66GdIiwgInNob3J0X25hbWUiOiAi6re87ISx7J6lIOujqO2LtCIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjNGY0NmU1IiwgInRoZW1lX2NvbG9yIjogIiM0ZjQ2ZTUiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNQUFBQURBQ0FNQUFBQmxBcHcxQUFBQklGQk1WRVgvLy8vKy8vL3k4LzNnNS8vZzRQZkIzZXcwMDVsNnBzOTdmT1o2ZStkNGUrcDVldWg0ZXV4M2VlOTRlZWwyZU90NGVPUjRlT0YyZHVGMWR1aDFkZUowZE9CeWMrVnljdDl2Y3VKd2NPRnViK0J3Y054dWJ0dHVidHR0YmQ1c2JOMXRiTmxyYTk1cGFkMXFhZGhwYU5kblo5bG5adGhtWmRSbFpOaGpZdGhrWXROZ1g5VmVYdFJlWGRKZFhORmRXODFjVzlKYld0RmNXY3hhV014WlY4NVhWYzVZVmNoV1ZNeFdWTWRWVXNaVFVzeFVVY1pTVU1wU1VNWlRVTU5SVHNSUVRzbFFUY1ZQVE1WTlNzZFBUTUJPU3I5TVNjRkxTTUpNU0w1TFI3MUpScjVLUnJ0SVJMeElRN3BIUTdsR1E3cEdRcmxHUWJkRlFMZEVRTGhEUDdaQ1ByWkJQYlJBTzdNL09yRStPYkErT0s4OU42MDhONjA4TnF3N05hbzVNcWFka2JSekFBQVZaMGxFUVZSNDJzMmRhVnNiU1pLQUM1QXNHYytDQllqREhKSkJSclk0QkFoekdJTjhBT2F5Z2NidTdwbmRtZjcvLzJJcjc0akl5S3lTRUwwYlR6OFM3VS92V3hrUm1WV1ZWVXIrS3g3L1lHSU14U1NKYVJ1emFjeUplQ1ZpU2NSckZjczYzcVR4VnNZN0cyc2kxazFzYlcxdHk5amQzWDJ2WS8rRGpvOGZQMzVLL2diK09jdHZEQUEvTlZoYmd3WmJXOGJBQ2V6dk8vNHNBWTUvZERSbU1JVUU1dWFvQVJvQ3liK0tCTmFRZ09OM0J2dEc0S09NNU1uNFV3UElqNFlBOHErdU1nT2dEQ0QvdGpjQzJRSWgvdEdnZ09TZm1pSUNyMTQ1ZzFvTjgydUJkKytZRWRqQ0FyWUV0TUhIckJUaStVZnBFQUFKemE4TlVBbjcvTllBRnpISW9Bd0JXY01SZ1JDK3oyOEVYazVxL2lsVHc3T0VYMmJROG5La2h0L3hKUXd5S0s5QUNIOTBUSHk4U0dQc2hZQi9BZmpUSG9UNVBZT2FMOEIwb1hVbzREY2gwSVhDQWlIOEY2T0VQLzFqN0tYa0Y1OVRScURxQk9hY1FBMm0wSnQ4QW9aL2wvSkhCWGorbE5ieXYxQVNraitOU2ZIeGNrckhkTFZhbmNYemdEQ29jUUpNRzlYOEc0aGZHZXp2NDJrZ0lNQWZmbzlmeFVzUXhxQ3FESEFicmRXUXdSdW1qY0pKWUdOakEvSHZhbjdVUlhtQnZ2bWhBV21qUzA1Z09kaEdZUlBsK0pYQXZ1UG5CYkw1UjdQNFpSM00wbWxBR2VBaWxnTE1MT2I0UVFJNUFjUFBDWVQ0UnpsK3JEQUZZaHBua0MvZzhjT0YwSVlVMk1vUStNUUo5TW9QRENEL1ZIVjJaaVkyQk9GNVdQTnpBdSt6QmZMd1AxZmhqUURpcjg3TUlJTWxMTENpK1pFQkw3RGR5d2dFK0VjZHY4Ri9IazBoMFlabVprQVNMVGtCWWJDeVl2aURBcHUrQUsxaFh5Q1QvM21NSDdmUnRKSHkvRFhCN3d5NGhZVGczOXdFSzJscHdQQVRnU3orNTQ3ZkJOK0VKTDlLb0prWnlsK1QvSEFJNkFoc0tBSEV2OHRWQUJFSXpMK0cvem5EanhSb0JzMUlmanNBUzFrQ3BvdHVJSUZkZng1Mi9FZ2d0SDZJODBNRndqOGorVDBCbFVIQ1FBdG8vbFpNd0RzVitPUUpQSjdmR21oKzNZZm1zY0h5OGpMaVh6WDhNUUh2WE9hVEo4Q3ZuM3ZqZnpsQkJRVC9QRHNDbGw5bmtNKy95YXhFOThrQU9JSHhBUDhMbHI4c3dqZVltS0JESVBqbjU1Y1d2Q1pFdXlqSHY0bFBCVkFKYS83UFNaRC9IMkgrc3VVWG4zQUFKdWdRU1A3NUJhOEptWG5ZTEVVZC81cmpqd2tvZzg5R1lGd0pqR01CdDM2TDhCT0JDZGRGUlVqK2VjUmZNL3htS2YxVzhLY0dMU3V3cVFLZlRlNXpBbDhTelMvUng4ZnBBSVQ1bllVL0JGVW5NR01FRUQ4VmFPbkFBdmlDMEQ0bjhFVUpqQ3NCeXUvT0gwUDhXb0VNUWRVVG1GOWFYSVQ4TG9Xa0FPS25BbWdXSnRQd1p5VXdyZ1RHb1VCZWZsd0VsUXJsMXdLTFFtRFI4U01CekU4RS9HV0VFL2lzQkJ5L0s0UlJHMmo5eHZDWHk1Qy9Nb0VUU1BOTEFUa0lLMWFnWVdyWThiZGdEU3NCTXczdlV3SEpMd1hHbGNDNEVWRDhZK0Q2U1EvOGxRbFV3b1ovWVZGR3JWYTNBbzNHS2hWb29TYTYyWGI4dS90VTROT3g0RThOa25FWXVoREcxUFZEcy82UDhwY3hQNmxoemI4Z0RlcTF1aFZvTk41UUFjY3ZCZHB0ZndEY05IWjgvSmtSMEhta3I3ZlI4eGVlM3hvb2ZuWUVsRUJkaE9QM0JCei9odVJQQlhZRWZjZVZzTzFCeDNvQXFJRDhITE1DdWZqTGlOOFU4UXlzQWNkZmQveDJHZ01qZ1BqYjJ6dENvTk41RHdWVUJSOS9ZZ1VRLzVnNTljMFNLQ1ArQ2NRL1kwdWdqZ1JTL2dadG9pMlFRSnAvUi9EdlFvR1BvQVdwSWc3eWo3MGdBdVdJUUNVcVFQbEZFMjBZZ1daQVlMc3RCRkorS0NEcGo0U0I1dmNFeHNiRyt4Q29WSndCUHdzZy9vYmcxd0xOZ01CMld3Z0lmaUJ3S1BtRmdPSDNCY2FCd0ZndUFjdGZjZnhWT2d1UUNtaElnYWJnRDQyQUVoQkZZQVVPRHczL2NWQUFKSkhtdHd1aGROS044MWNjUDJ5aVdxQm1CQm9xVXY0bTRtK1JHbTVyZml0d0lBUVVmeTRCWS9CY0QwSTVNQTlVZ0VDVkU1QTFYQ01DZ3IrSitGc2JWRUFrVUVjSUtINGhvUGs5Z1VsMkJQS1VBZUN2a0FHd3M0Q2FoRjBHcVFLZ0FtdE93UEIzQlArdTRUOXcvRmJncXhLWW5HVDdVQjRCeEQvQkxPVFVMRmFySTRGVlgyQ3RSZmlGZ09EWDY0aFVnUEE3Z1Vrck1Ca1ZpUE5YYUF1YTBmeGtHdGI4UkdETnBCQ29ZQ1hRTVFLTzN3bWNKNHBmQzRqdlNaLy94Zk5RRlJOK2Z4SllVQUoxWDZCSlU4aHZRWkEvRlRnU0FvRGZDRXdxZ1VrMUVwTktZQkx5dXlwK25vTy9HdUszQWhGK1Q4RHdhd0hDTHdUVUxjWngrWjhNUVQ5cEJGNnE2NTl3T2ZIUzc1L0JTWXpoWHdFVm5Bb1lpdzI0RHBYOE80aGZDUnpqQkJJQ2sxNk1hWTB4ZGY5T1hyL1YxMCtFUWZwUElmNEpyd1V0ZU91NEZkQkMwM2dtdzdhZ1RTMnc0d21rUFFnTGZBa0ttSEVZVS9jZjFlVm5RUzg5MU5veko3Ky9EbDFKMVJjb2YyckE4QnVCUFRNSkdJSFBuN3VXUHl5UURzUVl1Tnp3SEgyWjlTZm1uMkRPWkJheFFMbVFKTWxRc1U3NG41VkNBOURaMzl2VC9FNmcyOVg4VVFGNTd6b2NlZmoxcVNUZ0gwNWtGQnFZLzltekp1UjNGZERwN0FtQkF5VFE3WFl0Zjk4Q1FmNHFXUVJCZ2RKUW9xTkkrS1dCNVc4ai9qM0Jqd1ZzQW1VSVRQYkNQeEhsVHdYcXhjUkZpUW84YTRYNDl3NnNnS3BoVXdIbi9RdUUrYXVBZndFTFFQNWtxTnhzWVlGbmJjQy9RL2tQSFAreGJrR24yUUtQNUY5QS9KVWhLSkFNVjZqQXN3M0h2K1A0allEbDd5cUIwMnlCL3Zobk9QNVVvSlRnR0Zsb1VnUEh2K1A0dFlEajcwTCttTURMeVY3ckZ3N0FBbXloWGdiSlZrU3I0RmtUQ2V4QkFWY0FTc0R3bnlmVGNNY2s1dGNDVXo3L0JJNDgvTjRJcEsyb1ZXSU1qTUFlRklBdFZHU1E1VThGcGllbjdZNVB0SDlQSjlIVTFKVDRFSmVlZWY0cXp3K3VwVWlCK2pCandDUVJIWUM5QXpBTGQ1WEFLUktRNE5PVDlnK3pmMC9zdndLM1RzV2xjNSsvaXZCQkFWUCtScU04UkFXR3lvd0JrMEdTLzBqemQrVUFVQUd6MWRPa2tkbC9DTGMvU0dDL2JzUDhNSUhFR3M2ckF0YUFDSmdFRWdKZEpmREZGMEFCOTAraVVOeFR1ZmdYZkg3T1lIamVhMFc0QitrT0JBYWdDMXBRU0dDYTVWY0s1dHZIai9FcmdaVkNrcU1WZWZ5SFZBQU13RGRHWURySWo3ZENFUHhzL2taamZzUXY1RXFSSmhHWnhCVC9FUm9BSS9EdEt1bVJQOFVsL1BoV2pPVmZaUGliellyZmlvWkhTcHlCNDhjVllEUG9UUEJmWFBVNEFsWDIyT2ZrRjJ0b3Z4VUZERndIT2tUOFhjUWZFWmlld2hMVmdmQTNtLzU4TmpReVFnc1paSkJaUm5ldGdPSVhBaGRSQVRnTVZZaytDUDVtazJtbUkwWFB3SnZEcklEbVA1UDhHUUxWS3A4NGp0d3YzeUMvRVdnV2NoaVU2QUFjTzM0aklQbWpBdktvOThpL3VNaE5BSkMvVlM4d1plQzFvaXdCelU4RVp0SC96S2FzMCtDbUl3ZWZtNy9ocm1SVmM3VWkwNE1PYVFhZE92NUxJakE3Tyt0RXhON3RxdmdHM0JuOENEL0kzMnJsYWtWN0I1RUJPRC9UL0VoZzFnaUliNzE5UHYyZVlZLzdJL2hiTGFZVkZkdTBrQSs4Wlp6a2wzUFltUkFRL0VwQWNXdmk2YmxaRUhPek05Rmd6Myt6K0Z2Y2ZMYlE1Z1I4L2xQRUx3VWs5NXg5WUFGOHpjcHRoek96Y3hGMGNQMEJIMzZmM3dpVUN5TytRYUhWOWdUTUpIeEMrYzlVQlFzQm5TeU9mODdzKzdmNy8yZlY5czhndjA2ZTNQeWxrVFQ4TWlpMDIxUkFyNEpPVGh5L0ZWQURjSk1ZY1BEQWhkbHdhNThEVXdKenpKRjNyVDgzZjdNNE1zSWJGRHV3a050MkFFN2dBSmdNVXZ4R3dNUDFRdTgvZkR6L2l1Ym5ERW9kaHYvSThDdUJNODJ2QjBBSnFBM09PZmhwOU1LdkJLcVdueW1Eb1hJSDhoL3kvT2VTLzFMeFN3RzlRWnRJdkhvSy9yUjhSeUlHdy9XT25RUW92eFF3YXpnbGNDTUVYczBxOURURXh4eDQvaEZyeFBqcjlYejhwUkVVdnNGSWE2OWRLclhkTXByeW54SCtWTUNnNjBDUGpjenBmMGsvZy94MUZESCtKdUhuREFvN2FCRjBnaExvekI4QUxRQkRadE1yTHVpYWh4NzhEUDVHa2ZJWDU1bHJSUjcvaVNzQXM0aVdBamNCZ1dESS9jUDk4ODk3L0tWMm01bVNTMDdnUkFqSU1UZzlOUlZ3Z1FmZ2V6NEJ1WFZiN2g5ZXhPSGpoL2hSK2Nvb2l5dWgzTld1TUw5YWhJSUIrSjVQWU1rR0FwZjdIK3IwSG1xQW4rSVhLdkphZEx2RXJJcVV3SW1LTGhTNDBBS1cveTdoZ2NtSGlWcU41VjlaOGZFUnYxKyt4YnJpMzJuN3A1Z2o3ZHo4VUdBSkhYRDNzUVQ1YTFJQjg4ZnhtM3o1TnR2bVprRGJQMEVycGdLQTN4TXdCWXdFQksvOTRBUHgxMk9IdjVsUnZzVlcyd3AwbXQ3VnJ1SDgvSGZKNjFldlhyODJiMzFna05XMzJ6K2ZnNytKK1NzRnB2MjB3ZDA4djVtMkR3RS9GYmk2dWtZQ01zemo0c3docjhHdDh6SXdPT1VuK0V6NWxqRi9wME5iMGRBQjVDY0NsMWZYMTQ3ZkNMdzJMMHp3K2IzZytEbjh3T3hibkFmOCttNWtpZFpBZUFBc2Z5cndBd2k4WHJJbVNxTVdpaFdmMytLdmV2ekI4c1czNDR0NFNjZnluNmtPZEcwRmZpQUJIUEw5Q1R5L0g0MEczc2ZuK0JmQzVZdHZaKzhVNEExWXRvSjUvb2VBZ0k1SDhrZktsOTZPYjFtRFFwM25QMU5Uc0JXUS9QY1pBcDVDa0o3ajkxWVBybnk5N1FSNzVoNWdzWDNDVFdFaC9vakE4ckorQzRwNStJdndOM0FnL0NheitFLzU1eEUvM0U2UUx1RHF4YlFYRFpjT292eFdRQmJ3dlJCWVJyaVFQdzM5L0w1OWlEbkUzeVRCbDI4anhwOUd1MUxaT2V5UlB4VXdCM3BaZmhxWFpSd3JtQi9relNwT0hjTmZqNVV2enk4WG9TZEF3T2MzQW5JR3VCY0NQeE5EYnVJMU9QS09ueWErM0QvUDg3Y3l5N2NuL2xPVzN3ajhsQUtac1FLZW5jcmdiN1V5eXpjUC93bHRvSmRBQVBMbkVvRDhieWFLaFVLeHpQTGJMYUNsME9KL1VQeGE0R2MrQWNTdmRyME5GWDEraTgrVWIzMGcvRW9BOC8rS0Nyd3g3Myt3L0hiWFd6SEl2eEl0Mzk3NXlRQjh0d0svQ2Y2Z3dKczM3djA1TnNDZW42SFNLcFA3K05LYktkOE5qSi9KZnhMa3YvYjRRd0p2L0ZoZFJYdVdoc29zZitEY25WbS9FZjdETVArRnozOTMvMXRBUUJ6NVpROWRQZlZWSkp2ZU9QNmM1WnViSDNiUTYydkpmd3Y1ZjAvaWg5MitQMFFFT1hFcTFMUGJEeXpmblh6OEovbjRvWUE4NnRuOEM5NjVOK0Z2UkJiLy9mTmZFSDRoNFBpRmdNVE01bCt0RC9sYnhtQ3dsOTY0OU1uUGZ3YjVyd20vRWFERWI5OHFiRXd2d3IvK1VRTDhsVmo1N2d5TS94WWxVQ3JnODZjRzZqbE44N3lwZWY5RG1kc3lscWQ4ZC9ybnY3RDgxNFFmQ3NpRExqLzBPOVBlNnVjMHpmT2ErZzlteTFnbFdMN3ovZk9mUnZsVGdRZkwvMGZpb01XaGZ4dU1kKy9ldldWMm1oVHFlYzdkSDhOL0NmbHZJYjhSZUJzTkFXN2ZBTVJ0ZXN0WS9BK08vNGZsZHhYd3h4OEpRQTN3ZzJoeGR5U2lpMy9NdjljYi93WERmdy81a2NBN2RhelZBWGRmaUovZHAxRU1YM29iTVArdDViY0RrQXFnSEZGZmI5R1g0eGR6Vm1tSTJUSVdMMSs4ZXV1SjM4NWdQMzVZZnBoQXFRQ0x5b2JjNE5sc2NWdkdBclB2NFBudkxUOFd5Qk42RzBDV1FYRWpqcyt1bjNQeDMxbCtNQUIvNWhWd2U1ejVUVy9jbFhNT1B6Zi9CZUwvd2ZBTGdUL3pDc0E5MnMwRmJzc1lLdCtkRUg2Yy96U0QvOTduenhSWVc0UDVvNTgzcWdRTUNsV0VQMUQrTzh2L0UvSm5DWmkzTHBHbmRkaE5iK2JTVzcvOEpIOHU0L3kvSy82UXdCcDVmeWJaMWJuQjdiL1ZzKy9nK1g5RStKSEFHanJ3a0grTmJwSGZZTloxSzAvTGY2LzRmMkorS0tDcEFiWUx1c20vVkdBM3ZlMFEvS2ZuQndJYWxlWDNodUJaa2RzeVJsZHVEUDhoZS8wa2cvOHV6UC9QWkUyM21yVmdyTE1HQlc3TEdMZndSRStERFp3L0ZWaDdGeWRYcnlCZTg1N1dZYmVNOGNrRDhQdmt2dy94QzRFZ3Z3UzNyMUNtQmlYT29CSk4va1AyK3VHaitDTUM5a2NZTnZRYlpKdGVHVER6V1NPOGRnanduejJLSHd1c3I3dlVjZncyOGhnVTJvR2xtNGVmZy85SE5yOFRXRGM1NDlBSi8rWm1LVThyWWhmT1h2WVBpdjlmQ1UyWTlURC81cWJYaW9yOHBqZUcvd2pqOTgzL0IrYi9WK0lmYzU5LzA0UzNSWjdkTXNid0gyWHpYL2JGTHdUV28veGJqbitMTWRoaFZrVVZ3cS8yZi9yNEh2ODE0Yi9MNWc4S2JHMXQ2ZmVmaTlpMDcvK2tCcVVPc3lwcVFQNGp5TjhkTkg5SVlBdUhmRzJqZXZtaDkrZ2pZMUJvYTN5OWYvN29oTm4vTXhoK0liQ2xpTmZSbDBNSHYrTWh3M3RhcDhWc2Vqc0FUM0ZtODE5Uy90dDgrYThFQktZaVhrZGY2Q2RJWUhpRjdEK3JQVlMzeVIvbnYraUYvdytHLzcrVHJWZ3crTHU3SGUreHU0clhpa3FIbUwrYndYL2RMMzlRWUR2SXY3dnJ0YUs5RWlkd0JKNWZZUG5KNGUrTG54RUlvWVAzcjdhOWg5Wm9JVmNNUHN2UEh2NysrSDJCR0xpT1RvY2E3Qk9EZ3VFL1J2eXh3OThudnhQWVp2a2xNT0VYTHo4a3JXai9BTzIvSGE2Ymg4amQ4d3RkNXVLSnozL2JLNzhWRUxRQmZpL0VTNVM5Ujc2YXcrQ21oM21OQmVBLzlmZ3ZCOEgvUDhsMlpzWkQ3alRVTjJwRmN0Nnl0dzRLTGZNYUZQejhDTGQ5d09lLzc0My8zOGwyT0ZoKzgrYk1EbmxvOE9CQXY3NnB1T2ZlZ3RJZi8yODk4TWNFb3Z6QW9HU20zVmFwVUNoVzNEdEVldU8vN1lzZkM0aDZWZUFoL24wUWJaTS9lc0Z2Z3REVDlJL3czL2ZPandSVXl6SEVFSnpqMXdZSGlQL1lPL3FrKy9qODM4MzlvNzc0b1lBbDlzRTUvSDE4d21VS2wvS2ZCdFp1UFA5dnZmSURBWnpxVEJCK2dmM3hDQ1FPdzgvUVkzNjlmMFBmUC9MNS84emkvM2Z5L3IyZzE4ZDlONFNlbDU4OStnZ2Z0ditieC9NTGdWUkJKOHh1cmtQUDhCOW44MTlBL212Q2YrZnUzL1hJLzUvay9mdjhXWU4valEyOHZ6U0xYejIvaGhkdk53UGhqd3NNaHYvOEhQRWJmTXQvZCtmdS8vYk1IeFZneUhQeWY3R3RYNzFGeC9GYi9BRC9yeDc1QXdKZTFlYm5seThSUlBTTy8rcks0dCs0L1dOcS93WjcveWlibnhjSUpFNEd2M3VOS1lRSGgxL3gzd0QrdTBmemN3SWZQZ0J1bXZnNjhQdUh1NXJlOGp0NjBQd2wvdzNndjlNYlFQWCtEWFAvdHlkK1JrRGowdU9PK1BXUEdERDhLSFhRbVl0OWZzM3QzMWI3OStUK3BYNzVuY0FIeko4QjcvT1QxQmU5RTYxOHpQT0RidisvUHZ5YS8xZC8vRXJnZytiT3gvL3ArTmo4ZmdGTUhNaC81dmd2T1g2Tkwva3RmbC84VXVCREpQd2pIK01IcVhNT0ZtNVhWNGovaDhZMzJ3OGZ3LytmNU1PSGZQenF4NmVpL0REMXowSHRZbjU3M2ZQZXgrK2RQME9BOHV0Zm9Qb2M1UWU5VTlNRC91LzJ1djg5ekI0NmZlWG1Ed2dJNUVmelgzbjQ4dFRMOHZ2WjB3ZS9MeURJL2J6UDRqOC9EL1BEMXUvNG1lenBoLyt2Skx0b1dmNHZLREQrdHpEL25YMyt5OCtldnZpcEFBWW5CLy9SL0xyN1BDaCtpdDhYUHhFQTVMcnJZUG92Skw2ZSsvSE52bndKODkvcDV2OEErWDkvTEQ4UVFQbE9EanpQLzVYaC8zWUZ3MWF2cHI5N2VJRDhFTDlQZmkyUVZ1NUhMbU4wZkdFRDgzOVR3ZEJUL0FlNDhIa3MvMS9KcDAvbWR5cno4WCtWSVlreGVvRGZKYy9EVS9BTGdVREdESUxmbGU1VDhXdUJBZkJmWGZuWi96Znd4d1VFYkRhLy9HQkwxNXgwUFNGL1ZPQXJpTno4WU5VcHI1ZzhNYjh2OE5XSGQvRk5BaE4rdG5IZXFvRHc5c1RyOXdIeWV3SUtOTUx2Ulp5ZjBKdkxQZ1BqcHdKZlk1SEY3N0luakQ5b2ZpUHc5V3Z2L095aDEvdzQ4OTFaKzhENXRVQXNjYjU5NjRuLzFwWHVBeW5kcCtCWEFqM25UYS84djM0OUZiOFU2SW4veW84Ymp0L2gvL3IxaFB4Q1lMRDgzcnJ0YWZsVGdjSHczNExHLzNmeS81WDBsUDNCWTQvNFlmRStOWDlFb0IvK0J4Ui9CMzlZSUR0N3ZHbnI3ditBUHlpUXdYOXpjL1AvZy8rdi93VUIvUGhVb2YzSmZnQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FNQUFBRERwaVRJQUFBQklGQk1WRVgvLy8vKy8vL3o5ZjNsNS9yZzUvL2o0L2ZBM2V3MDA1bDhpT0I2ZStkNWUrcDVldWg0ZXUxM2VlOTRlZWwyZU90M2VPVjRlT0oyZHVGMWR1aDFkZUowZE9CeWMrVnljdDl3Y3VOd2NlRnViK0J3Y054dWJ0dHRiZDVzYk4xdGJObHJhOTVwYWQxcWFkaHBhTmhvWjlwblp0bG5aZFJsWk5oalk5aGtZOU5pWWRWZ1g5VmZYdFZlWGRKZFhORmRYTTFjVzlOYld0RmNXY3hhV014WlY4NVlWc3BYVmMxV1U4eFVVc3hXVk1kVlVzWlRVY3BVVWNWU1VNdFNVTWRUVU1SU1Q4TlJUc1JRVHNsUVRjVlBUTVZOU3NkUFRNQk9TcjlNU2NGTFNNSk1TTDVMUjcxSlJyNUtScnRJUkx0SFE3cEdRcmxGUWJoRVA3WkRQN2RDUHJaQlBiUkJQTE0vT3JFL09iRStPYkErT0s4OU42MDhONjA4TnF3N05hbzVNcWFka2JSekFBQVZaMGxFUVZSNDJzMmRhVnNiU1pLQUM1QXNHYytDQllqREhKSkJSclk0QkFoekdJTjhBT2F5Z2NidTdwbmRtZjcvLzJJcjc0akl5S3lTRUwwYlR6OFM3VS92V3hrUm1WV1ZWVXIrS3g3L1lHSU14U1NKYVJ1emFjeUplQ1ZpU2NSckZjczYzcVR4VnNZN0cyc2kxazFzYlcxdHk5amQzWDJ2WS8rRGpvOGZQMzVLL2diK09jdHZEQUEvTlZoYmd3WmJXOGJBQ2V6dk8vNHNBWTUvZERSbU1JVUU1dWFvQVJvQ3liK0tCTmFRZ09OM0J2dEc0S09NNU1uNFV3UElqNFlBOHErdU1nT2dEQ0QvdGpjQzJRSWgvdEdnZ09TZm1pSUNyMTQ1ZzFvTjgydUJkKytZRWRqQ0FyWUV0TUhIckJUaStVZnBFQUFKemE4TlVBbjcvTllBRnpISW9Bd0JXY01SZ1JDK3oyOEVYazVxL2lsVHc3T0VYMmJROG5La2h0L3hKUXd5S0s5QUNIOTBUSHk4U0dQc2hZQi9BZmpUSG9UNVBZT2FMOEIwb1hVbzREY2gwSVhDQWlIOEY2T0VQLzFqN0tYa0Y1OVRScURxQk9hY1FBMm0wSnQ4QW9aL2wvSkhCWGorbE5ieXYxQVNraitOU2ZIeGNrckhkTFZhbmNYemdEQ29jUUpNRzlYOEc0aGZHZXp2NDJrZ0lNQWZmbzlmeFVzUXhxQ3FESEFicmRXUXdSdW1qY0pKWUdOakEvSHZhbjdVUlhtQnZ2bWhBV21qUzA1Z09kaEdZUlBsK0pYQXZ1UG5CYkw1UjdQNFpSM00wbWxBR2VBaWxnTE1MT2I0UVFJNUFjUFBDWVQ0UnpsK3JEQUZZaHBua0MvZzhjT0YwSVlVMk1vUStNUUo5TW9QRENEL1ZIVjJaaVkyQk9GNVdQTnpBdSt6QmZMd1AxZmhqUURpcjg3TUlJTWxMTENpK1pFQkw3RGR5d2dFK0VjZHY4Ri9IazBoMFlabVprQVNMVGtCWWJDeVl2aURBcHUrQUsxaFh5Q1QvM21NSDdmUnRKSHkvRFhCN3d5NGhZVGczOXdFSzJscHdQQVRnU3orNTQ3ZkJOK0VKTDlLb0prWnlsK1QvSEFJNkFoc0tBSEV2OHRWQUJFSXpMK0cvem5EanhSb0JzMUlmanNBUzFrQ3BvdHVJSUZkZng1Mi9FZ2d0SDZJODBNRndqOGorVDBCbFVIQ1FBdG8vbFpNd0RzVitPUUpQSjdmR21oKzNZZm1zY0h5OGpMaVh6WDhNUUh2WE9hVEo4Q3ZuM3ZqZnpsQkJRVC9QRHNDbGw5bmtNKy95YXhFOThrQU9JSHhBUDhMbHI4c3dqZVltS0JESVBqbjU1Y1d2Q1pFdXlqSHY0bFBCVkFKYS83UFNaRC9IMkgrc3VVWG4zQUFKdWdRU1A3NUJhOEptWG5ZTEVVZC81cmpqd2tvZzg5R1lGd0pqR01CdDM2TDhCT0JDZGRGUlVqK2VjUmZNL3htS2YxVzhLY0dMU3V3cVFLZlRlNXpBbDhTelMvUng4ZnBBSVQ1bllVL0JGVW5NR01FRUQ4VmFPbkFBdmlDMEQ0bjhFVUpqQ3NCeXUvT0gwUDhXb0VNUWRVVG1GOWFYSVQ4TG9Xa0FPS25BbWdXSnRQd1p5VXdyZ1RHb1VCZWZsd0VsUXJsMXdLTFFtRFI4U01CekU4RS9HV0VFL2lzQkJ5L0s0UlJHMmo5eHZDWHk1Qy9Nb0VUU1BOTEFUa0lLMWFnWVdyWThiZGdEU3NCTXczdlV3SEpMd1hHbGNDNEVWRDhZK0Q2U1EvOGxRbFV3b1ovWVZGR3JWYTNBbzNHS2hWb29TYTYyWGI4dS90VTROT3g0RThOa25FWXVoREcxUFZEcy82UDhwY3hQNmxoemI4Z0RlcTF1aFZvTk41UUFjY3ZCZHB0ZndEY05IWjgvSmtSMEhta3I3ZlI4eGVlM3hvb2ZuWUVsRUJkaE9QM0JCei9odVJQQlhZRWZjZVZzTzFCeDNvQXFJRDhITE1DdWZqTGlOOFU4UXlzQWNkZmQveDJHZ01qZ1BqYjJ6dENvTk41RHdWVUJSOS9ZZ1VRLzVnNTljMFNLQ1ArQ2NRL1kwdWdqZ1JTL2dadG9pMlFRSnAvUi9EdlFvR1BvQVdwSWc3eWo3MGdBdVdJUUNVcVFQbEZFMjBZZ1daQVlMc3RCRkorS0NEcGo0U0I1dmNFeHNiRyt4Q29WSndCUHdzZy9vYmcxd0xOZ01CMld3Z0lmaUJ3S1BtRmdPSDNCY2FCd0ZndUFjdGZjZnhWT2d1UUNtaElnYWJnRDQyQUVoQkZZQVVPRHczL2NWQUFKSkhtdHd1aGROS044MWNjUDJ5aVdxQm1CQm9xVXY0bTRtK1JHbTVyZml0d0lBUVVmeTRCWS9CY0QwSTVNQTlVZ0VDVkU1QTFYQ01DZ3IrSitGc2JWRUFrVUVjSUtINGhvUGs5Z1VsMkJQS1VBZUN2a0FHd3M0Q2FoRjBHcVFLZ0FtdE93UEIzQlArdTRUOXcvRmJncXhLWW5HVDdVQjRCeEQvQkxPVFVMRmFySTRGVlgyQ3RSZmlGZ09EWDY0aFVnUEE3Z1Vrck1Ca1ZpUE5YYUF1YTBmeGtHdGI4UkdETnBCQ29ZQ1hRTVFLTzN3bWNKNHBmQzRqdlNaLy94Zk5RRlJOK2Z4SllVQUoxWDZCSlU4aHZRWkEvRlRnU0FvRGZDRXdxZ1VrMUVwTktZQkx5dXlwK25vTy9HdUszQWhGK1Q4RHdhd0hDTHdUVUxjWngrWjhNUVQ5cEJGNnE2NTl3T2ZIUzc1L0JTWXpoWHdFVm5Bb1lpdzI0RHBYOE80aGZDUnpqQkJJQ2sxNk1hWTB4ZGY5T1hyL1YxMCtFUWZwUElmNEpyd1V0ZU91NEZkQkMwM2dtdzdhZ1RTMnc0d21rUFFnTGZBa0ttSEVZVS9jZjFlVm5RUzg5MU5veko3Ky9EbDFKMVJjb2YyckE4QnVCUFRNSkdJSFBuN3VXUHl5UURzUVl1Tnp3SEgyWjlTZm1uMkRPWkJheFFMbVFKTWxRc1U3NG41VkNBOURaMzl2VC9FNmcyOVg4VVFGNTd6b2NlZmoxcVNUZ0gwNWtGQnFZLzltekp1UjNGZERwN0FtQkF5VFE3WFl0Zjk4Q1FmNHFXUVJCZ2RKUW9xTkkrS1dCNVc4ai9qM0Jqd1ZzQW1VSVRQYkNQeEhsVHdYcXhjUkZpUW84YTRYNDl3NnNnS3BoVXdIbi9RdUUrYXVBZndFTFFQNWtxTnhzWVlGbmJjQy9RL2tQSFAreGJrR24yUUtQNUY5QS9KVWhLSkFNVjZqQXN3M0h2K1A0allEbDd5cUIwMnlCL3Zobk9QNVVvSlRnR0Zsb1VnUEh2K1A0dFlEajcwTCttTURMeVY3ckZ3N0FBbXloWGdiSlZrU3I0RmtUQ2V4QkFWY0FTc0R3bnlmVGNNY2s1dGNDVXo3L0JJNDgvTjRJcEsyb1ZXSU1qTUFlRklBdFZHU1E1VThGcGllbjdZNVB0SDlQSjlIVTFKVDRFSmVlZWY0cXp3K3VwVWlCK2pCandDUVJIWUM5QXpBTGQ1WEFLUktRNE5PVDlnK3pmMC9zdndLM1RzV2xjNSsvaXZCQkFWUCtScU04UkFXR3lvd0JrMEdTLzBqemQrVUFVQUd6MWRPa2tkbC9DTGMvU0dDL2JzUDhNSUhFR3M2ckF0YUFDSmdFRWdKZEpmREZGMEFCOTAraVVOeFR1ZmdYZkg3T1lIamVhMFc0QitrT0JBYWdDMXBRU0dDYTVWY0s1dHZIai9FcmdaVkNrcU1WZWZ5SFZBQU13RGRHWURySWo3ZENFUHhzL2taamZzUXY1RXFSSmhHWnhCVC9FUm9BSS9EdEt1bVJQOFVsL1BoV2pPVmZaUGliellyZmlvWkhTcHlCNDhjVllEUG9UUEJmWFBVNEFsWDIyT2ZrRjJ0b3Z4VUZERndIT2tUOFhjUWZFWmlld2hMVmdmQTNtLzU4TmpReVFnc1paSkJaUm5ldGdPSVhBaGRSQVRnTVZZaytDUDVtazJtbUkwWFB3SnZEcklEbVA1UDhHUUxWS3A4NGp0d3YzeUMvRVdnV2NoaVU2QUFjTzM0aklQbWpBdktvOThpL3VNaE5BSkMvVlM4d1plQzFvaXdCelU4RVp0SC96S2FzMCtDbUl3ZWZtNy9ocm1SVmM3VWkwNE1PYVFhZE92NUxJakE3Tyt0RXhON3RxdmdHM0JuOENEL0kzMnJsYWtWN0I1RUJPRC9UL0VoZzFnaUliNzE5UHYyZVlZLzdJL2hiTGFZVkZkdTBrQSs4Wlp6a2wzUFltUkFRL0VwQWNXdmk2YmxaRUhPek05Rmd6Myt6K0Z2Y2ZMYlE1Z1I4L2xQRUx3VWs5NXg5WUFGOHpjcHRoek96Y3hGMGNQMEJIMzZmM3dpVUN5TytRYUhWOWdUTUpIeEMrYzlVQlFzQm5TeU9mODdzKzdmNy8yZlY5czhndjA2ZTNQeWxrVFQ4TWlpMDIxUkFyNEpPVGh5L0ZWQURjSk1ZY1BEQWhkbHdhNThEVXdKenpKRjNyVDgzZjdNNE1zSWJGRHV3a050MkFFN2dBSmdNVXZ4R3dNUDFRdTgvZkR6L2l1Ym5ERW9kaHYvSThDdUJNODJ2QjBBSnFBM09PZmhwOU1LdkJLcVdueW1Eb1hJSDhoL3kvT2VTLzFMeFN3RzlRWnRJdkhvSy9yUjhSeUlHdy9XT25RUW92eFF3YXpnbGNDTUVYczBxOURURXh4eDQvaEZyeFBqcjlYejhwUkVVdnNGSWE2OWRLclhkTXByeW54SCtWTUNnNjBDUGpjenBmMGsvZy94MUZESCtKdUhuREFvN2FCRjBnaExvekI4QUxRQkRadE1yTHVpYWh4NzhEUDVHa2ZJWDU1bHJSUjcvaVNzQXM0aVdBamNCZ1dESS9jUDk4ODk3L0tWMm01bVNTMDdnUkFqSU1UZzlOUlZ3Z1FmZ2V6NEJ1WFZiN2g5ZXhPSGpoL2hSK2Nvb2l5dWgzTld1TUw5YWhJSUIrSjVQWU1rR0FwZjdIK3IwSG1xQW4rSVhLdkphZEx2RXJJcVV3SW1LTGhTNDBBS1cveTdoZ2NtSGlWcU41VjlaOGZFUnYxKyt4YnJpMzJuN3A1Z2o3ZHo4VUdBSkhYRDNzUVQ1YTFJQjg4ZnhtM3o1TnR2bVprRGJQMEVycGdLQTN4TXdCWXdFQksvOTRBUHgxMk9IdjVsUnZzVlcyd3AwbXQ3VnJ1SDgvSGZKNjFldlhyODJiMzFna05XMzJ6K2ZnNytKK1NzRnB2MjB3ZDA4djVtMkR3RS9GYmk2dWtZQ01zemo0c3docjhHdDh6SXdPT1VuK0V6NWxqRi9wME5iMGRBQjVDY0NsMWZYMTQ3ZkNMdzJMMHp3K2IzZytEbjh3T3hibkFmOCttNWtpZFpBZUFBc2Z5cndBd2k4WHJJbVNxTVdpaFdmMytLdmV2ekI4c1czNDR0NFNjZnluNmtPZEcwRmZpQUJIUEw5Q1R5L0g0MEczc2ZuK0JmQzVZdHZaKzhVNEExWXRvSjUvb2VBZ0k1SDhrZktsOTZPYjFtRFFwM25QMU5Uc0JXUS9QY1pBcDVDa0o3ajkxWVBybnk5N1FSNzVoNWdzWDNDVFdFaC9vakE4ckorQzRwNStJdndOM0FnL0NheitFLzU1eEUvM0U2UUx1RHF4YlFYRFpjT292eFdRQmJ3dlJCWVJyaVFQdzM5L0w1OWlEbkUzeVRCbDI4anhwOUd1MUxaT2V5UlB4VXdCM3BaZmhxWFpSd3JtQi9relNwT0hjTmZqNVV2enk4WG9TZEF3T2MzQW5JR3VCY0NQeE5EYnVJMU9QS09ueWErM0QvUDg3Y3l5N2NuL2xPVzN3ajhsQUtac1FLZW5jcmdiN1V5eXpjUC93bHRvSmRBQVBMbkVvRDhieWFLaFVLeHpQTGJMYUNsME9KL1VQeGE0R2MrQWNTdmRyME5GWDEraTgrVWIzMGcvRW9BOC8rS0Nyd3g3Myt3L0hiWFd6SEl2eEl0Mzk3NXlRQjh0d0svQ2Y2Z3dKczM3djA1TnNDZW42SFNLcFA3K05LYktkOE5qSi9KZnhMa3YvYjRRd0p2L0ZoZFJYdVdoc29zZitEY25WbS9FZjdETVArRnozOTMvMXRBUUJ6NVpROWRQZlZWSkp2ZU9QNmM1WnViSDNiUTYydkpmd3Y1ZjAvaWg5MitQMFFFT1hFcTFMUGJEeXpmblh6OEovbjRvWUE4NnRuOEM5NjVOK0Z2UkJiLy9mTmZFSDRoNFBpRmdNVE01bCt0RC9sYnhtQ3dsOTY0OU1uUGZ3YjVyd20vRWFERWI5OHFiRXd2d3IvK1VRTDhsVmo1N2d5TS94WWxVQ3JnODZjRzZqbE44N3lwZWY5RG1kc3lscWQ4ZC9ybnY3RDgxNFFmQ3NpRExqLzBPOVBlNnVjMHpmT2ErZzlteTFnbFdMN3ovZk9mUnZsVGdRZkwvMGZpb01XaGZ4dU1kKy9ldldWMm1oVHFlYzdkSDhOL0NmbHZJYjhSZUJzTkFXN2ZBTVJ0ZXN0WS9BK08vNGZsZHhYd3h4OEpRQTN3ZzJoeGR5U2lpMy9NdjljYi93WERmdy81a2NBN2RhelZBWGRmaUovZHAxRU1YM29iTVArdDViY0RrQXFnSEZGZmI5R1g0eGR6Vm1tSTJUSVdMMSs4ZXV1SjM4NWdQMzVZZnBoQXFRQ0x5b2JjNE5sc2NWdkdBclB2NFBudkxUOFd5Qk42RzBDV1FYRWpqcyt1bjNQeDMxbCtNQUIvNWhWd2U1ejVUVy9jbFhNT1B6Zi9CZUwvd2ZBTGdUL3pDc0E5MnMwRmJzc1lLdCtkRUg2Yy96U0QvOTduenhSWVc0UDVvNTgzcWdRTUNsV0VQMUQrTzh2L0UvSm5DWmkzTHBHbmRkaE5iK2JTVzcvOEpIOHU0L3kvSy82UXdCcDVmeWJaMWJuQjdiL1ZzKy9nK1g5RStKSEFHanJ3a0grTmJwSGZZTloxSzAvTGY2LzRmMkorS0tDcEFiWUx1c20vVkdBM3ZlMFEvS2ZuQndJYWxlWDNodUJaa2RzeVJsZHVEUDhoZS8wa2cvOHV6UC9QWkUyM21yVmdyTE1HQlc3TEdMZndSRStERFp3L0ZWaDdGeWRYcnlCZTg1N1dZYmVNOGNrRDhQdmt2dy94QzRFZ3Z3UzNyMUNtQmlYT29CSk4va1AyK3VHaitDTUM5a2NZTnZRYlpKdGVHVER6V1NPOGRnanduejJLSHd1c3I3dlVjZncyOGhnVTJvR2xtNGVmZy85SE5yOFRXRGM1NDlBSi8rWm1LVThyWWhmT1h2WVBpdjlmQ1UyWTlURC81cWJYaW9yOHBqZUcvd2pqOTgzL0IrYi9WK0lmYzU5LzA0UzNSWjdkTXNid0gyWHpYL2JGTHdUV28veGJqbitMTWRoaFZrVVZ3cS8yZi9yNEh2ODE0Yi9MNWc4S2JHMXQ2ZmVmaTlpMDcvK2tCcVVPc3lwcVFQNGp5TjhkTkg5SVlBdUhmRzJqZXZtaDkrZ2pZMUJvYTN5OWYvN29oTm4vTXhoK0liQ2xpTmZSbDBNSHYrTWh3M3RhcDhWc2Vqc0FUM0ZtODE5Uy90dDgrYThFQktZaVhrZGY2Q2RJWUhpRjdEK3JQVlMzeVIvbnYraUYvdytHLzcrVHJWZ3crTHU3SGUreHU0clhpa3FIbUwrYndYL2RMMzlRWUR2SXY3dnJ0YUs5RWlkd0JKNWZZUG5KNGUrTG54RUlvWVAzcjdhOWg5Wm9JVmNNUHN2UEh2NysrSDJCR0xpT1RvY2E3Qk9EZ3VFL1J2eXh3OThudnhQWVp2a2xNT0VYTHo4a3JXai9BTzIvSGE2Ymg4amQ4d3RkNXVLSnozL2JLNzhWRUxRQmZpL0VTNVM5Ujc2YXcrQ21oM21OQmVBLzlmZ3ZCOEgvUDhsMlpzWkQ3alRVTjJwRmN0Nnl0dzRLTGZNYUZQejhDTGQ5d09lLzc0My8zOGwyT0ZoKzgrYk1EbmxvOE9CQXY3NnB1T2ZlZ3RJZi8yODk4TWNFb3Z6QW9HU20zVmFwVUNoVzNEdEVldU8vN1lzZkM0aDZWZUFoL24wUWJaTS9lc0Z2Z3REVDlJL3czL2ZPandSVXl6SEVFSnpqMXdZSGlQL1lPL3FrKy9qODM4MzlvNzc0b1lBbDlzRTUvSDE4d21VS2wvS2ZCdFp1UFA5dnZmSURBWnpxVEJCK2dmM3hDQ1FPdzgvUVkzNjlmMFBmUC9MNS84emkvM2Z5L3IyZzE4ZDlONFNlbDU4OStnZ2Z0ditieC9NTGdWUkJKOHh1cmtQUDhCOW44MTlBL212Q2YrZnUzL1hJLzUvay9mdjhXWU4valEyOHZ6U0xYejIvaGhkdk53UGhqd3NNaHYvOEhQRWJmTXQvZCtmdS8vYk1IeFZneUhQeWY3R3RYNzFGeC9GYi9BRC9yeDc1QXdKZTFlYm5seThSUlBTTy8rcks0dCs0L1dOcS93WjcveWlibnhjSUpFNEd2M3VOS1lRSGgxL3gzd0QrdTBmemN3SWZQZ0J1bXZnNjhQdUh1NXJlOGp0NjBQd2wvdzNndjlNYlFQWCtEWFAvdHlkK1JrRGowdU9PK1BXUEdERDhLSFhRbVl0OWZzM3QzMWI3OStUK3BYNzVuY0FIeko4QjcvT1QxQmU5RTYxOHpQT0RidisvUHZ5YS8xZC8vRXJnZytiT3gvL3ArTmo4ZmdGTUhNaC81dmd2T1g2Tkwva3RmbC84VXVCREpQd2pIK01IcVhNT0ZtNVhWNGovaDhZMzJ3OGZ3LytmNU1PSGZQenF4NmVpL0REMXowSHRZbjU3M2ZQZXgrK2RQME9BOHV0Zm9Qb2M1UWU5VTlNRC91LzJ1djg5ekI0NmZlWG1Ed2dJNUVmelgzbjQ4dFRMOHZ2WjB3ZS9MeURJL2J6UDRqOC9EL1BEMXUvNG1lenBoLyt2Skx0b1dmNHZLREQrdHpEL25YMyt5OCtldnZpcEFBWW5CLy9SL0xyN1BDaCtpdDhYUHhFQTVMcnJZUG92Skw2ZSsvSE52bndKODkvcDV2OEErWDkvTEQ4UVFQbE9EanpQLzVYaC8zWUZ3MWF2cHI5N2VJRDhFTDlQZmkyUVZ1NUhMbU4wZkdFRDgzOVR3ZEJUL0FlNDhIa3MvMS9KcDAvbWR5cno4WCtWSVlreGVvRGZKYy9EVS9BTGdVREdESUxmbGU1VDhXdUJBZkJmWGZuWi96Znd4d1VFYkRhLy9HQkwxNXgwUFNGL1ZPQXJpTno4WU5VcHI1ZzhNYjh2OE5XSGQvRk5BaE4rdG5IZXFvRHc5c1RyOXdIeWV3SUtOTUx2Ulp5ZjBKdkxQZ1BqcHdKZlk1SEY3N0luakQ5b2ZpUHc5V3Z2L095aDEvdzQ4OTFaKzhENXRVQXNjYjU5NjRuLzFwWHVBeW5kcCtCWEFqM25UYS84djM0OUZiOFU2SW4veW84Ymp0L2gvL3IxaFB4Q1lMRDgzcnJ0YWZsVGdjSHczNExHLzNmeS81WDBsUDNCWTQvNFlmRStOWDlFb0IvK0J4Ui9CMzlZSUR0N3ZHbnI3ditBUHlpUXdYOXpjL1AvZy8rdi93VUIvUGhVb2YzSmZnQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19" />
+  <title>월·화·목·금 근성장 &amp; 뱃살빼기 루틴 트래커</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans KR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans KR', 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .main-nav-active {
+      background-color: #4f46e5;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+    }
+    .day-pill-active {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+    }
+    .calendar-day {
+      transition: all 0.15s ease;
+    }
+    .calendar-day:hover {
+      transform: translateY(-1px);
+    }
+    input[type=number]::-webkit-inner-spin-button,
+    input[type=number]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type=number] {
+      -moz-appearance: textfield;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- 상단 헤더 -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-md shadow-indigo-200 shrink-0">
+          <i data-lucide="dumbbell" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">근성장 &amp; 뱃살빼기 운동 앱</h1>
+          <p class="text-[11px] sm:text-xs text-slate-500">월·화·목·금 머신 분할 + 뱃살빼기 코어 루틴 · 기록 트래커</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button onclick="openRecordModal()" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs sm:text-sm font-bold px-3.5 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i>
+          <span>오늘 운동 기록</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 메인 네비게이션 탭 -->
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pb-3">
+      <nav class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1.5 rounded-2xl" aria-label="메인 메뉴">
+        <button id="main-tab-guide" onclick="switchMainTab('guide')" class="py-3 px-2 sm:px-4 rounded-xl text-sm font-extrabold transition flex items-center justify-center gap-2 cursor-pointer main-nav-active">
+          <i data-lucide="book-open" class="w-4 h-4 shrink-0"></i>
+          <span>루틴 가이드 (17종 + 뱃살)</span>
+        </button>
+        <button id="main-tab-tracker" onclick="switchMainTab('tracker')" class="py-3 px-2 sm:px-4 rounded-xl text-sm font-extrabold transition flex items-center justify-center gap-2 cursor-pointer text-slate-600 hover:bg-white/70">
+          <i data-lucide="bar-chart-2" class="w-4 h-4 shrink-0"></i>
+          <span>기록 &amp; 결과</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 컨테이너 -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- ===================================================================== -->
+    <!-- 섹션 1: 월·화·목·금 & 뱃살빼기 루틴 가이드                           -->
+    <!-- ===================================================================== -->
+    <section id="section-guide" class="space-y-5">
+      <!-- 상단 루틴 운영 핵심 요약 배너 -->
+      <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-lg">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            머신·덤벨 17종 분할 루틴 &amp; 뱃살 집중 코어
+          </div>
+          <h2 class="text-base sm:text-lg font-extrabold text-slate-900">요일 또는 뱃살빼기 탭을 눌러 동작 그림과 자세를 확인하세요</h2>
+          <p class="text-xs text-slate-500">근력 3~4세트(8~15회) + 마무리 뱃살 코어 · 세트 간 휴식 60~90초 · 식후 산책 병행</p>
+        </div>
+        <button onclick="recordTodayFromGuide(activeGuideDay)" class="shrink-0 inline-flex items-center justify-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold px-4 py-3 rounded-xl transition cursor-pointer">
+          <i data-lucide="check-square" class="w-4 h-4 text-emerald-400"></i>
+          <span>오늘 운동으로 기록</span>
+        </button>
+      </div>
+
+      <!-- 요일 + 뱃살빼기 선택 탭 (월 / 화 / 목 / 금 / 뱃살빼기 / 전체보기) -->
+      <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+        <button onclick="selectGuideDay('MON')" id="guide-pill-MON" class="relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer">
+          <div class="text-xs sm:text-sm font-extrabold">월요일</div>
+          <div class="text-[11px] font-semibold text-indigo-600 truncate">등·어깨·후면</div>
+        </button>
+        <button onclick="selectGuideDay('TUE')" id="guide-pill-TUE" class="relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer">
+          <div class="text-xs sm:text-sm font-extrabold">화요일</div>
+          <div class="text-[11px] font-semibold text-emerald-600 truncate">하체 앞·내전</div>
+        </button>
+        <button onclick="selectGuideDay('THU')" id="guide-pill-THU" class="relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer">
+          <div class="text-xs sm:text-sm font-extrabold">목요일</div>
+          <div class="text-[11px] font-semibold text-amber-600 truncate">가슴·팔·옆구리</div>
+        </button>
+        <button onclick="selectGuideDay('FRI')" id="guide-pill-FRI" class="relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer">
+          <div class="text-xs sm:text-sm font-extrabold">금요일</div>
+          <div class="text-[11px] font-semibold text-purple-600 truncate">하체 뒤·아랫배</div>
+        </button>
+        <button onclick="selectGuideDay('CORE')" id="guide-pill-CORE" class="relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer">
+          <div class="text-xs sm:text-sm font-extrabold">🔥 뱃살빼기</div>
+          <div class="text-[11px] font-semibold text-rose-600 truncate">코어·복부 집중</div>
+        </button>
+        <button onclick="selectGuideDay('ALL')" id="guide-pill-ALL" class="relative p-2.5 sm:p-3 rounded-2xl text-center transition cursor-pointer border-2 border-slate-800 bg-slate-100 text-slate-900 day-pill-active">
+          <div class="text-xs sm:text-sm font-extrabold">전체보기</div>
+          <div class="text-[11px] font-semibold text-slate-500 truncate">5개 루틴 모두</div>
+        </button>
+      </div>
+
+      <!-- 요일별 운동 카드 렌더링 컨테이너 -->
+      <div id="guide-cards-container" class="space-y-6"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 섹션 2: 운동 기록 & 최종 결과 대시보드                                  -->
+    <!-- ===================================================================== -->
+    <section id="section-tracker" class="space-y-6 hidden">
+      <!-- 상단 요약 KPI 4개 카드 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs sm:text-sm font-semibold text-slate-500">이번 주 목표 (주 4회+)</span>
+            <span class="p-2 rounded-lg bg-indigo-50 text-indigo-600"><i data-lucide="target" class="w-4 h-4"></i></span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1.5">
+              <span id="stat-week-count" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</span>
+              <span class="text-sm font-semibold text-slate-400">/ 4일</span>
+              <span id="stat-week-pct" class="ml-auto text-xs font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">0%</span>
+            </div>
+            <div class="w-full bg-slate-100 h-2 rounded-full mt-3 overflow-hidden">
+              <div id="stat-week-bar" class="bg-indigo-600 h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs sm:text-sm font-semibold text-slate-500">누적 운동일 / 식후산책</span>
+            <span class="p-2 rounded-lg bg-emerald-50 text-emerald-600"><i data-lucide="calendar-check" class="w-4 h-4"></i></span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-2">
+              <span id="stat-total-days" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0일</span>
+              <span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">산책 <span id="stat-walk-days">0</span>회</span>
+            </div>
+            <p id="stat-last-date" class="text-xs text-slate-400 mt-2">최근 운동: 아직 기록이 없습니다</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs sm:text-sm font-semibold text-slate-500">누적 완료 세트</span>
+            <span class="p-2 rounded-lg bg-amber-50 text-amber-600"><i data-lucide="layers" class="w-4 h-4"></i></span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1.5">
+              <span id="stat-total-sets" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</span>
+              <span class="text-sm font-semibold text-slate-400">세트</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-2">근비대 10~15회 &amp; 코어 자극</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs sm:text-sm font-semibold text-slate-500">누적 총 볼륨</span>
+            <span class="p-2 rounded-lg bg-purple-50 text-purple-600"><i data-lucide="trending-up" class="w-4 h-4"></i></span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1.5">
+              <span id="stat-total-volume" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</span>
+              <span class="text-sm font-semibold text-slate-400">kg</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-2">무게 × 횟수 × 완료세트 합계</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 요일별 & 뱃살빼기 루틴 누적 달성 현황 -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="bar-chart-3" class="w-4 h-4 text-indigo-600"></i>
+              분할 루틴 &amp; 뱃살빼기 누적 달성 현황
+            </h2>
+            <p class="text-xs text-slate-500 mt-0.5">카드를 누르면 해당 루틴 운동을 바로 기록할 수 있습니다.</p>
+          </div>
+          <div class="flex items-center gap-1.5 text-xs">
+            <button onclick="exportData()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition inline-flex items-center gap-1 cursor-pointer">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i> 백업
+            </button>
+            <label class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition inline-flex items-center gap-1 cursor-pointer">
+              <i data-lucide="upload" class="w-3.5 h-3.5"></i> 복원
+              <input type="file" accept=".json" class="hidden" onchange="importData(event)" />
+            </label>
+          </div>
+        </div>
+
+        <div id="split-progress-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3"></div>
+      </div>
+
+      <!-- 서브 뷰 전환 (달력 / 전체 기록 / 최고 무게 PR) -->
+      <div class="flex items-center gap-1.5 bg-white p-2 rounded-2xl border border-slate-200/80 shadow-sm overflow-x-auto">
+        <button id="subtab-btn-calendar" onclick="switchSubTab('calendar')" class="bg-slate-900 text-white flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+          <span>달력 &amp; 일별 결과</span>
+        </button>
+        <button id="subtab-btn-history" onclick="switchSubTab('history')" class="text-slate-600 hover:bg-slate-100 flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <i data-lucide="list-checks" class="w-4 h-4"></i>
+          <span>전체 기록 리스트</span>
+        </button>
+        <button id="subtab-btn-pr" onclick="switchSubTab('pr')" class="text-slate-600 hover:bg-slate-100 flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <i data-lucide="award" class="w-4 h-4"></i>
+          <span>종목별 최고 무게(PR)</span>
+        </button>
+      </div>
+
+      <!-- 서브뷰 1: 달력 & 선택 날짜 상세 -->
+      <div id="subview-calendar" class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 id="calendar-month-title" class="text-lg font-extrabold text-slate-900">2026년 12월</h3>
+            <div class="flex items-center gap-1.5">
+              <button onclick="changeMonth(-1)" class="p-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 cursor-pointer" aria-label="이전 달">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+              </button>
+              <button onclick="goToToday()" class="px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 cursor-pointer">
+                오늘
+              </button>
+              <button onclick="changeMonth(1)" class="p-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 cursor-pointer" aria-label="다음 달">
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-7 text-center text-xs font-bold text-slate-400 mb-2">
+            <div class="text-rose-400">일</div>
+            <div class="text-indigo-600">월(등·어깨)</div>
+            <div class="text-emerald-600">화(하체 앞)</div>
+            <div class="text-rose-500">수(뱃살코어)</div>
+            <div class="text-amber-600">목(가슴·팔)</div>
+            <div class="text-purple-600">금(하체 뒤)</div>
+            <div class="text-blue-400">토</div>
+          </div>
+
+          <div id="calendar-grid" class="grid grid-cols-7 gap-1.5"></div>
+
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-3 text-xs text-slate-500">
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span> 월(등·어깨)</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> 화(하체 앞)</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> 목(가슴·팔)</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span> 금(하체 뒤)</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> 뱃살빼기</span>
+            <span class="flex items-center gap-1">🚶 식후산책</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">선택한 날짜 최종 결과</span>
+                <h3 id="selected-date-title" class="text-lg font-extrabold text-slate-900 mt-0.5">2026년 12월 2일 (수)</h3>
+              </div>
+              <button onclick="openRecordModal(selectedDateStr)" class="px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold transition cursor-pointer">
+                + 이 날 기록
+              </button>
+            </div>
+            <div id="selected-date-content" class="mt-4 space-y-3"></div>
+          </div>
+          <div class="mt-6 pt-3 border-t border-slate-100 text-xs text-slate-400 flex items-center justify-between">
+            <span>저녁 식사 → 산책 → 근력+복부 → 야식 X</span>
+            <span class="font-semibold text-slate-500">단백질 80g+</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 서브뷰 2: 전체 기록 리스트 -->
+      <div id="subview-history" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-sm flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button onclick="setHistoryFilter('ALL')" data-filter="ALL" class="filter-chip bg-slate-900 text-white px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">전체</button>
+            <button onclick="setHistoryFilter('MON')" data-filter="MON" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">월(등·어깨)</button>
+            <button onclick="setHistoryFilter('TUE')" data-filter="TUE" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">화(하체 앞)</button>
+            <button onclick="setHistoryFilter('THU')" data-filter="THU" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">목(가슴·팔)</button>
+            <button onclick="setHistoryFilter('FRI')" data-filter="FRI" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">금(하체 뒤)</button>
+            <button onclick="setHistoryFilter('CORE')" data-filter="CORE" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">🔥 뱃살빼기</button>
+            <button onclick="setHistoryFilter('CUSTOM')" data-filter="CUSTOM" class="filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">자유 루틴</button>
+          </div>
+          <div class="relative w-full sm:w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="history-search" oninput="renderHistory()" placeholder="운동 종목 또는 메모 검색..." class="w-full pl-9 pr-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500" />
+          </div>
+        </div>
+        <div id="history-list" class="space-y-3"></div>
+      </div>
+
+      <!-- 서브뷰 3: 종목별 최고 기록(PR) -->
+      <div id="subview-pr" class="hidden">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="mb-4">
+            <h3 class="text-base font-extrabold text-slate-900">종목별 최고 중량(PR) &amp; 누적 성장 추이</h3>
+            <p class="text-xs text-slate-500 mt-0.5">10~12회 기준 무게가 한 칸씩 올라갈수록 골격근량이 성장하고 기초대사량이 높아집니다.</p>
+          </div>
+          <div id="pr-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 운동 기록 입력/수정 모달 -->
+  <div id="record-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      <div class="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 id="modal-title" class="text-lg font-extrabold text-slate-900">운동 기록 입력</h3>
+          <p class="text-xs text-slate-500">루틴 버튼을 누르면 추천 종목과 이전 무게가 자동으로 채워집니다.</p>
+        </div>
+        <button onclick="closeRecordModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-5 flex-1">
+        <input type="hidden" id="edit-record-id" value="" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="record-date" class="block text-xs font-bold text-slate-700 mb-1.5">운동 날짜</label>
+            <input type="date" id="record-date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-800 focus:outline-none focus:border-indigo-600" />
+          </div>
+
+          <div class="flex flex-col justify-end">
+            <label class="flex items-center justify-between p-3 rounded-xl border border-emerald-200 bg-emerald-50/60 cursor-pointer select-none">
+              <div class="flex items-center gap-2">
+                <i data-lucide="footprints" class="w-4 h-4 text-emerald-600"></i>
+                <span class="text-xs font-bold text-emerald-900">저녁 식후 산책 완료</span>
+              </div>
+              <input type="checkbox" id="record-walk" checked="" class="w-4 h-4 accent-emerald-600 rounded cursor-pointer" />
+            </label>
+          </div>
+        </div>
+
+        <!-- 요일 & 뱃살빼기 루틴 템플릿 빠른 불러오기 -->
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-2">루틴 빠른 불러오기</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            <button type="button" onclick="applyTemplate('MON')" id="tpl-btn-MON" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-indigo-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-indigo-600">월요일 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">등·어깨·후면+플랭크</div>
+            </button>
+            <button type="button" onclick="applyTemplate('TUE')" id="tpl-btn-TUE" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-emerald-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-emerald-600">화요일 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">하체 앞·내전+복부</div>
+            </button>
+            <button type="button" onclick="applyTemplate('THU')" id="tpl-btn-THU" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-amber-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-amber-600">목요일 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">가슴·팔+옆구리 뱃살</div>
+            </button>
+            <button type="button" onclick="applyTemplate('FRI')" id="tpl-btn-FRI" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-purple-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-purple-600">금요일 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">하체 뒤·내전+아랫배</div>
+            </button>
+            <button type="button" onclick="applyTemplate('CORE')" id="tpl-btn-CORE" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-rose-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-rose-600">🔥 뱃살빼기 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">코어·옆구리·복부 집중</div>
+            </button>
+            <button type="button" onclick="applyTemplate('CUSTOM')" id="tpl-btn-CUSTOM" class="tpl-btn p-2.5 rounded-xl border border-slate-200 hover:border-slate-500 text-left transition cursor-pointer">
+              <div class="text-xs font-extrabold text-slate-700">자유 루틴</div>
+              <div class="text-[11px] text-slate-500 truncate">직접 종목 구성</div>
+            </button>
+          </div>
+          <input type="hidden" id="record-routine-type" value="MON" />
+        </div>
+
+        <!-- 22종 전체 종목 원클릭 빠른 추가 바 -->
+        <div class="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-extrabold text-slate-700">⚡ 종목 원클릭 추가 · 상체 / 하체 / 뱃살 (마지막 저장값 자동 반영)</span>
+          </div>
+          <div id="quick-pick-chips" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- 종목 리스트 입력 영역 -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <label class="text-xs font-bold text-slate-700">운동 종목 및 세트 기록 (체크 시 완료)</label>
+            <button type="button" onclick="addExerciseRow()" class="inline-flex items-center gap-1 text-xs font-bold text-indigo-600 hover:text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg cursor-pointer">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> 빈 칸 직접 추가
+            </button>
+          </div>
+          <div id="exercise-rows-container" class="space-y-2.5"></div>
+        </div>
+
+        <div>
+          <label for="record-note" class="block text-xs font-bold text-slate-700 mb-1.5">오늘의 메모 (단백질 섭취 · 컨디션 · 무게 증량 등)</label>
+          <input type="text" id="record-note" placeholder="예: 무가당 두유 1팩 + 계란 2개 섭취, 복부 운동 3세트 완료!" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-indigo-600" />
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between gap-3">
+        <div class="text-xs text-slate-500">완료 체크된 종목만 최종 결과에 합산됩니다.</div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="closeRecordModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-xs sm:text-sm font-bold text-slate-700 cursor-pointer">취소</button>
+          <button type="button" onclick="saveWorkoutRecord()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-xs sm:text-sm font-bold text-white shadow-sm cursor-pointer">최종 결과 저장하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-xl transition-all">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-message">저장되었습니다.</span>
+  </div>
+
+  <!-- 커스텀 확인 다이얼로그 -->
+  <div id="confirm-dialog" class="fixed inset-0 bg-slate-900/50 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-5 shadow-xl border border-slate-200 space-y-4">
+      <h4 id="confirm-title" class="text-base font-extrabold text-slate-900">확인</h4>
+      <p id="confirm-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">진행하시겠습니까?</p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="confirm-cancel-btn" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 hover:bg-slate-50 cursor-pointer">취소</button>
+        <button id="confirm-ok-btn" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 cursor-pointer">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. 종목별 맞춤형 벡터 일러스트(SVG) 라이브러리 (22종 전체 대응)
+    // =========================================================================
+    function getExerciseIllustrationSVG(svgKey, accentColor = '#4f46e5', bgTint = '#eef2ff') {
+      const svgs = {
+        lat_pulldown: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <path d="M35 82 V16 H85 V24" fill="none" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="24" y="42" width="16" height="36" rx="2" fill="#94a3b8"/>
+            <line x1="24" y1="50" x2="40" y2="50" stroke="#475569" stroke-width="1.5"/>
+            <line x1="24" y1="58" x2="40" y2="58" stroke="#475569" stroke-width="1.5"/>
+            <line x1="72" y1="16" x2="72" y2="30" stroke="#475569" stroke-width="2"/>
+            <line x1="54" y1="30" x2="90" y2="30" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="72" cy="41" r="6" fill="#334155"/>
+            <path d="M56 30 L64 49 H80 L88 30" fill="none" stroke="${accentColor}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="65" y="48" width="14" height="18" rx="4" fill="${accentColor}"/>
+            <path d="M62 66 H84 V78" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M97 26 V40 M93 36 L97 41 L101 36" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        seated_row: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <rect x="18" y="20" width="16" height="62" rx="3" fill="#94a3b8"/>
+            <line x1="34" y1="74" x2="100" y2="74" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <line x1="46" y1="74" x2="38" y2="60" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="34" y1="54" x2="62" y2="54" stroke="#334155" stroke-width="2"/>
+            <circle cx="76" cy="36" r="6" fill="#334155"/>
+            <path d="M76 44 L78 64 L44 64" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="70" y="43" width="13" height="20" rx="5" fill="${accentColor}"/>
+            <path d="M75 48 L84 55 L62 54" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M58 43 H70 M66 39 L71 43 L66 47" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        shoulder_press: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <path d="M46 42 V76 H76" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <rect x="24" y="34" width="14" height="44" rx="2" fill="#94a3b8"/>
+            <circle cx="60" cy="40" r="6" fill="#334155"/>
+            <rect x="53" y="47" width="14" height="19" rx="4" fill="${accentColor}"/>
+            <path d="M47 24 V49 H73 V24" fill="none" stroke="${accentColor}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="42" y1="26" x2="52" y2="26" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="68" y1="26" x2="78" y2="26" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M56 66 H75 V80" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M88 34 V20 M84 24 L88 19 L92 24" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        rear_delt_fly: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 머신 패드 앞 가슴 대고 앉기 -->
+            <rect x="52" y="24" width="16" height="54" rx="4" fill="#cbd5e1"/>
+            <circle cx="60" cy="30" r="6" fill="#334155"/>
+            <rect x="52" y="38" width="16" height="22" rx="4" fill="${accentColor}"/>
+            <!-- 양팔을 뒤쪽으로 활짝 벌리기 -->
+            <path d="M52 43 L28 40 L22 48" fill="none" stroke="${accentColor}" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M68 43 L92 40 L98 48" fill="none" stroke="${accentColor}" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M54 60 L48 78 M66 60 L72 78" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <!-- 바깥/뒤로 벌리는 화살표 -->
+            <path d="M40 58 H25 M29 54 L24 58 L29 62" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M80 58 H95 M91 54 L96 58 L91 62" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        plank: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="16" y1="74" x2="104" y2="74" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="30" cy="48" r="6" fill="#334155"/>
+            <path d="M36 51 L64 53 L94 69" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M38 51 L62 53" stroke="${accentColor}" stroke-width="7" stroke-linecap="round"/>
+            <path d="M38 53 L35 70 H24" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M54 42 Q60 38 66 42" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        leg_press: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="24" y1="78" x2="96" y2="78" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="48" y1="76" x2="88" y2="26" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <path d="M26 52 L38 72 H52" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+            <line x1="72" y1="22" x2="86" y2="34" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="32" cy="42" r="5.5" fill="#334155"/>
+            <path d="M35 48 L45 66 L61 48 L77 30" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="35" y1="48" x2="45" y2="66" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M64 24 L74 16 M69 16 H74 V21" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        leg_extension: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <path d="M38 36 V66 H66" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <line x1="48" y1="66" x2="48" y2="82" stroke="#64748b" stroke-width="4"/>
+            <circle cx="46" cy="30" r="5.5" fill="#334155"/>
+            <rect x="41" y="37" width="11" height="24" rx="4" fill="${accentColor}"/>
+            <path d="M48 60 H70 L90 54" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="87" cy="58" r="4.5" fill="${accentColor}"/>
+            <path d="M84 44 Q92 46 94 52" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        hip_adductor: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 정면 시트 -->
+            <rect x="48" y="24" width="24" height="40" rx="5" fill="#cbd5e1"/>
+            <circle cx="60" cy="24" r="6" fill="#334155"/>
+            <rect x="52" y="32" width="16" height="22" rx="4" fill="${accentColor}"/>
+            <!-- 허벅지 안쪽 패드를 안으로 모으기 -->
+            <path d="M54 54 L42 64 L44 80" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 54 L78 64 L76 80" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="35" y="59" width="6" height="12" rx="2" fill="${accentColor}"/>
+            <rect x="79" y="59" width="6" height="12" rx="2" fill="${accentColor}"/>
+            <!-- 안쪽으로 모으는 화살표 -->
+            <path d="M24 65 H34 M30 61 L35 65 L30 69" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M96 65 H86 M90 61 L85 65 L90 69" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        hip_abductor: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 정면 시트 -->
+            <rect x="48" y="24" width="24" height="40" rx="5" fill="#cbd5e1"/>
+            <circle cx="60" cy="24" r="6" fill="#334155"/>
+            <rect x="52" y="32" width="16" height="22" rx="4" fill="${accentColor}"/>
+            <!-- 무릎 바깥 패드를 밖으로 밀어 벌리기 -->
+            <path d="M54 54 L40 62 L38 80" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 54 L80 62 L82 80" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="32" y="56" width="6" height="12" rx="2" fill="${accentColor}"/>
+            <rect x="82" y="56" width="6" height="12" rx="2" fill="${accentColor}"/>
+            <!-- 바깥쪽으로 벌리는 화살표 -->
+            <path d="M27 62 H14 M19 58 L14 62 L19 66" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M93 62 H106 M101 58 L106 62 L101 66" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        seated_leg_curl: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 앉는 머신 프레임 -->
+            <path d="M36 32 V62 H66" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <line x1="46" y1="62" x2="46" y2="80" stroke="#64748b" stroke-width="4"/>
+            <!-- 허벅지 고정 패드 -->
+            <rect x="56" y="51" width="12" height="5" rx="2" fill="#475569"/>
+            <!-- 사람 (앉아서 무릎 아래로 접기) -->
+            <circle cx="44" cy="26" r="5.5" fill="#334155"/>
+            <rect x="39" y="33" width="11" height="24" rx="4" fill="${accentColor}"/>
+            <path d="M46 57 H70 L66 78" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 발목 뒤 롤러 패드 -->
+            <circle cx="72" cy="75" r="4.5" fill="${accentColor}"/>
+            <!-- 아래/뒤로 접는 화살표 -->
+            <path d="M84 62 Q82 74 75 79" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        crunch: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="16" y1="76" x2="104" y2="76" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="38" cy="46" r="5.5" fill="#334155"/>
+            <path d="M43 52 Q54 68 68 69 L80 48 L92 71" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M43 52 Q54 67 66 69" fill="none" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M35 36 Q46 34 52 42" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        chest_press: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <rect x="22" y="22" width="15" height="60" rx="3" fill="#94a3b8"/>
+            <path d="M42 36 V68 H68" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="50" cy="30" r="5.5" fill="#334155"/>
+            <rect x="44" y="37" width="12" height="24" rx="4" fill="${accentColor}"/>
+            <path d="M52 44 H82" stroke="${accentColor}" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="82" y1="34" x2="82" y2="54" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M52 62 H70 V78" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M88 44 H100 M96 40 L101 44 L96 48" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        pec_deck: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <rect x="52" y="24" width="16" height="54" rx="4" fill="#cbd5e1"/>
+            <circle cx="60" cy="30" r="6" fill="#334155"/>
+            <rect x="52" y="38" width="16" height="22" rx="4" fill="${accentColor}"/>
+            <path d="M52 42 L34 46 L42 56" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M68 42 L86 46 L78 56" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M54 60 L48 78 M66 60 L72 78" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M40 64 H52 M68 64 H80" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        pushdown: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <path d="M32 82 V16 H56" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <line x1="54" y1="16" x2="54" y2="54" stroke="#475569" stroke-width="2"/>
+            <circle cx="72" cy="26" r="5.5" fill="#334155"/>
+            <rect x="66" y="33" width="12" height="23" rx="4" fill="${accentColor}"/>
+            <path d="M70 37 V49 L52 54" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="72" y1="56" x2="72" y2="80" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M44 46 V60 M40 56 L44 61 L48 56" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        bicep_curl: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <circle cx="60" cy="24" r="6" fill="#334155"/>
+            <rect x="53" y="32" width="14" height="24" rx="4" fill="${accentColor}"/>
+            <path d="M55 37 V51 L43 40" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="42" cy="39" r="3.5" fill="#1e293b"/>
+            <line x1="60" y1="56" x2="60" y2="80" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M35 50 Q34 42 40 38" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        lateral_raise: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <circle cx="60" cy="24" r="6" fill="#334155"/>
+            <rect x="53" y="32" width="14" height="26" rx="4" fill="${accentColor}"/>
+            <path d="M56 58 V82 M64 58 V82" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <!-- 팔을 옆으로 어깨 높이까지 -->
+            <path d="M54 37 L33 40" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round"/>
+            <path d="M66 37 L87 40" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round"/>
+            <line x1="31" y1="33" x2="31" y2="47" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+            <line x1="89" y1="33" x2="89" y2="47" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+            <path d="M22 62 V48 M18 53 L22 47 L26 53" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M98 62 V48 M94 53 L98 47 L102 53" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>`,
+        hammer_curl: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <circle cx="60" cy="22" r="6" fill="#334155"/>
+            <rect x="53" y="30" width="14" height="26" rx="4" fill="${accentColor}"/>
+            <path d="M56 56 V82 M64 56 V82" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <!-- 양팔 해머 그립 (손바닥이 마주 보게) -->
+            <path d="M54 36 V52 L44 40" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 36 V52 L76 40" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="41" y="31" width="5" height="14" rx="2" fill="#1e293b"/>
+            <rect x="74" y="31" width="5" height="14" rx="2" fill="#1e293b"/>
+            <rect x="39" y="30" width="9" height="3" rx="1.5" fill="#475569"/>
+            <rect x="72" y="30" width="9" height="3" rx="1.5" fill="#475569"/>
+            <path d="M31 52 Q30 42 38 36 M89 52 Q90 42 82 36" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        incline_press: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 각도 있는 등받이 + 좌석 -->
+            <line x1="45" y1="72" x2="26" y2="35" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+            <line x1="40" y1="75" x2="62" y2="75" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M52 78 V86" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <!-- 뒤로 기대어 앉은 몸통 + 머리 -->
+            <line x1="51" y1="67" x2="37" y2="41" stroke="${accentColor}" stroke-width="9" stroke-linecap="round"/>
+            <circle cx="33" cy="31" r="5.5" fill="#334155"/>
+            <!-- 다리 -->
+            <path d="M52 69 H67 V85" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 위쪽 앞으로 미는 팔 + 손잡이 -->
+            <path d="M39 45 L63 34" fill="none" stroke="${accentColor}" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="67" y1="26" x2="63" y2="42" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M78 42 L94 28 M87 28 H94 V35" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>`,
+        overhead_triceps: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <path d="M28 84 V14 H72" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="51" cy="38" r="5.5" fill="#334155"/>
+            <rect x="45" y="46" width="12" height="25" rx="4" fill="${accentColor}"/>
+            <path d="M52 71 V84" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+            <!-- 머리 뒤에서 팔꿈치를 고정하고 위로 펴기 -->
+            <path d="M58 52 L60 26 L72 14" fill="none" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="40" y1="14" x2="73" y2="14" stroke="#475569" stroke-width="1.5"/>
+            <circle cx="73" cy="14" r="3.2" fill="#1e293b"/>
+            <path d="M84 36 V22 M80 27 L84 21 L88 27" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>`,
+        side_heel_touch: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <!-- 바닥 매트 -->
+            <line x1="14" y1="76" x2="106" y2="76" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <!-- 천장을 보고 누워 어깨를 살짝 든 자세 + 무릎 세우기 -->
+            <circle cx="30" cy="54" r="5.5" fill="#334155"/>
+            <path d="M35 59 Q48 69 64 69 L78 48 L90 71" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 상체 코어 강조 -->
+            <path d="M36 59 Q48 68 62 69" fill="none" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <!-- 팔을 뻗어 발뒤꿈치(90,71) 쪽으로 옆구리를 굽혀 터치 -->
+            <path d="M44 61 L86 71" fill="none" stroke="${accentColor}" stroke-width="3.6" stroke-linecap="round"/>
+            <circle cx="88" cy="71" r="3.2" fill="${accentColor}"/>
+            <!-- 옆구리 수축 방향 화살표 -->
+            <path d="M48 44 Q62 42 74 52" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M70 53 L75 53 L74 48" fill="none" stroke="${accentColor}" stroke-width="2" stroke-linecap="round"/>
+          </svg>`,
+        bicycle_crunch: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="16" y1="76" x2="104" y2="76" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <!-- 바이시클 크런치 (팔꿈치와 반대 무릎 교차) -->
+            <circle cx="36" cy="48" r="5.5" fill="#334155"/>
+            <path d="M41 53 Q52 67 66 67" fill="none" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M44 52 L56 44" stroke="${accentColor}" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M66 67 L58 46 L68 42" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 67 L94 56" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M49 36 Q57 33 63 38" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        mountain_climber: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="16" y1="76" x2="104" y2="76" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <!-- 마운틴 클라이머 -->
+            <circle cx="30" cy="40" r="5.5" fill="#334155"/>
+            <line x1="35" y1="45" x2="66" y2="54" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <line x1="36" y1="46" x2="34" y2="72" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+            <path d="M66 54 L50 64 L56 72" fill="none" stroke="${accentColor}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="66" y1="54" x2="94" y2="72" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M58 67 H46 M50 63 L45 67 L50 71" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`,
+        leg_raise: `
+          <svg viewBox="0 0 120 96" class="w-full h-full">
+            <rect x="6" y="6" width="108" height="84" rx="12" fill="${bgTint}"/>
+            <line x1="16" y1="76" x2="104" y2="76" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="28" cy="65" r="5.5" fill="#334155"/>
+            <line x1="34" y1="68" x2="64" y2="68" stroke="${accentColor}" stroke-width="6.5" stroke-linecap="round"/>
+            <line x1="64" y1="68" x2="86" y2="34" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M94 58 Q96 44 90 36" fill="none" stroke="${accentColor}" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>`
+      };
+      return svgs[svgKey] || svgs.lat_pulldown;
+    }
+
+    // =========================================================================
+    // 2. 요일별 & 뱃살빼기 루틴 데이터 (요청하신 12개 종목 + 뱃살 코어 완비)
+    // =========================================================================
+    const STORAGE_KEY = 'fit_metabolic_tracker_v2';
+
+    const ROUTINE_META = {
+      MON: {
+        code: 'MON',
+        label: '월요일 루틴',
+        shortLabel: '월(등·어깨)',
+        part: '상체 당기기 · 어깨 · 이두 + 코어·옆구리',
+        goalDesc: 'Lat Pulldown, Seated Row, Shoulder Press는 4세트로 볼륨을 높이고, Lateral Raise·Rear Deltoid·Hammer Curl로 어깨 폭과 팔 두께를 키운 뒤 Plank·사이드 힐터치·바이시클 크런치로 코어와 옆구리를 다집니다.',
+        accentHex: '#4f46e5',
+        bgTint: '#eef2ff',
+        headerBg: 'bg-indigo-600 text-white',
+        cardBorder: 'border-indigo-200',
+        badgeClass: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+        dotClass: 'bg-indigo-500',
+        barClass: 'bg-indigo-600',
+        exercises: [
+          {
+            name: 'Lat Pulldown (랫풀다운)',
+            target: '광배근 · 등 상부',
+            weight: 30, sets: 4, reps: 12, unit: '회', completed: true,
+            svgKey: 'lat_pulldown',
+            tip: '가슴을 살짝 들고 팔꿈치를 옆구리 아래로 찍어 누르듯 쇄골 앞까지 당깁니다.'
+          },
+          {
+            name: 'Seated Row (시티드 로우)',
+            target: '등 중앙 · 승모근 하부',
+            weight: 25, sets: 4, reps: 12, unit: '회', completed: true,
+            svgKey: 'seated_row',
+            tip: '허리가 굽지 않게 세운 상태에서 양쪽 날개뼈를 뒤로 모으며 배꼽 쪽으로 당깁니다.'
+          },
+          {
+            name: 'Shoulder Press (숄더프레스)',
+            target: '전면 · 측면 삼각근',
+            weight: 15, sets: 4, reps: 12, unit: '회', completed: true,
+            svgKey: 'shoulder_press',
+            tip: '손잡이가 귀 옆 높이에 오도록 의자를 맞추고, 승모근이 으쓱하지 않게 수직으로 밉니다.'
+          },
+          {
+            name: 'Lateral Raise (사이드 레터럴 레이즈)',
+            target: '측면 삼각근 (어깨 넓이 · 상체 볼륨)',
+            weight: 4, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'lateral_raise',
+            tip: '팔꿈치를 살짝 굽힌 채 덤벨을 옆으로 어깨 높이까지만 들어 올립니다. 반동 없이 2~3초에 걸쳐 천천히 내려 어깨 옆면에 자극을 유지하세요.'
+          },
+          {
+            name: 'Rear Deltoid Fly (리어 델토이드)',
+            target: '후면 삼각근 · 굽은 어깨 교정',
+            weight: 15, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'rear_delt_fly',
+            tip: '패드에 가슴을 대고 앉아 팔꿈치를 살짝 편 채 양팔을 뒤쪽으로 넓게 벌려 어깨 뒤쪽을 수축합니다.'
+          },
+          {
+            name: 'Hammer Curl (해머 컬)',
+            target: '상완근 · 상완요골근 · 이두 바깥쪽 (팔 두께)',
+            weight: 8, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'hammer_curl',
+            tip: '손바닥이 서로 마주 보게 덤벨을 쥐고, 팔꿈치를 옆구리에 고정한 채 어깨 쪽으로 감아 올립니다. 올릴 때보다 내릴 때를 더 천천히 하세요.'
+          },
+          {
+            name: 'Plank (플랭크)',
+            target: '복횡근 · 코어 · 뱃살 지지력',
+            weight: 0, sets: 3, reps: 45, unit: '초', completed: true,
+            svgKey: 'plank',
+            tip: '엉덩이가 처지거나 솟지 않게 배꼽을 등 쪽으로 당겨 코어에 힘을 준 채 버팁니다.'
+          },
+          {
+            name: '사이드 힐터치 (옆구리 뱃살)',
+            target: '외복사근 · 내복사근 · 옆구리',
+            weight: 0, sets: 3, reps: 24, unit: '회', completed: true,
+            svgKey: 'side_heel_touch',
+            tip: '천장을 보고 누워 무릎을 세우고 어깨를 살짝 든 상태에서, 허리가 꺾이지 않게 상체를 좌우 옆으로 굽혀 같은 쪽 발뒤꿈치를 번갈아 터치합니다 (좌우 12회씩).'
+          },
+          {
+            name: '바이시클 크런치 (복부 전체 연소)',
+            target: '상·하복부 + 외복사근 동시 자극',
+            weight: 0, sets: 3, reps: 20, unit: '회', completed: true,
+            svgKey: 'bicycle_crunch',
+            tip: '자전거를 타듯 다리를 교차하면서 오른쪽 팔꿈치와 왼쪽 무릎이 서로 가까워지도록 상체를 비틉니다.'
+          }
+        ]
+      },
+      TUE: {
+        code: 'TUE',
+        label: '화요일 루틴',
+        shortLabel: '화(하체 앞·내전)',
+        part: '하체 앞면 · 허벅지 안쪽·엉덩이 바깥쪽 + 윗배·코어 뱃살',
+        goalDesc: 'Leg Press, Leg Extension, Hip Adductor, Hip Abductor로 하체 근육량과 혈당 소모량을 높이고 크런치(윗배)·플랭크(코어 안정)·마운틴 클라이머(유산소)로 윗배와 칼로리 소모를 높입니다.',
+        accentHex: '#059669',
+        bgTint: '#ecfdf5',
+        headerBg: 'bg-emerald-600 text-white',
+        cardBorder: 'border-emerald-200',
+        badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        dotClass: 'bg-emerald-500',
+        barClass: 'bg-emerald-600',
+        exercises: [
+          {
+            name: 'Leg Press (레그프레스)',
+            target: '허벅지 전체 · 둔근',
+            weight: 70, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'leg_press',
+            tip: '발판 중앙에 어깨너비로 발을 두고, 무릎이 안쪽으로 모이지 않게 발뒤꿈치로 밀어냅니다.'
+          },
+          {
+            name: 'Leg Extension (레그익스텐션)',
+            target: '대퇴사두근 (허벅지 앞)',
+            weight: 30, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'leg_extension',
+            tip: '무릎 관절과 기구 회전축을 일치시킨 뒤, 발목을 몸쪽으로 당긴 상태에서 다리를 쭉 폅니다.'
+          },
+          {
+            name: 'Hip Adductor (힙 어덕터)',
+            target: '내전근 (허벅지 안쪽)',
+            weight: 35, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'hip_adductor',
+            tip: '허리를 등받이에 밀착한 채 허벅지 안쪽 힘으로 양쪽 패드를 천천히 모아 1초 멈춥니다.'
+          },
+          {
+            name: 'Hip Abductor (힙 어브덕터)',
+            target: '외전근 · 중둔근 (엉덩이 옆·바깥쪽)',
+            weight: 35, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'hip_abductor',
+            tip: '등받이에 허리를 붙이고 무릎 바깥 패드를 엉덩이 옆 근육 힘으로 천천히 벌린 뒤 1초 멈추고, 반동 없이 모아줍니다.'
+          },
+          {
+            name: '크런치 (윗배 뱃살 집중)',
+            target: '복직근 상부 · 윗배 라인',
+            weight: 0, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'crunch',
+            tip: '목을 손으로 당기지 말고 숨을 내쉬며 갈비뼈를 골반 쪽으로 말아 올려 상복부를 쥐어짭니다.'
+          },
+          {
+            name: 'Plank (플랭크)',
+            target: '복횡근 · 코어 · 뱃살 지지력',
+            weight: 0, sets: 3, reps: 45, unit: '초', completed: true,
+            svgKey: 'plank',
+            tip: '엉덩이가 처지거나 솟지 않게 배꼽을 등 쪽으로 당겨 코어에 힘을 준 채 버팁니다.'
+          },
+          {
+            name: '마운틴 클라이머 (뱃살 유산소 코어)',
+            target: '전신 칼로리 소모 · 하복부',
+            weight: 0, sets: 3, reps: 30, unit: '초', completed: true,
+            svgKey: 'mountain_climber',
+            tip: '플랭크 자세에서 엉덩이가 들썩이지 않게 고정하고 무릎을 가슴 쪽으로 빠르게 번갈아 당깁니다.'
+          }
+        ]
+      },
+      THU: {
+        code: 'THU',
+        label: '목요일 루틴',
+        shortLabel: '목(가슴·팔·옆구리)',
+        part: '상체 밀기 · 이두·삼두 + 복부·옆구리 뱃살',
+        goalDesc: '체스트프레스(4세트)와 Incline Press로 가슴 두께와 윗선을, Pushdown·Overhead Triceps·Biceps Curl로 팔을 키우고 사이드 힐터치(옆구리)·크런치(윗배)·레그레이즈(아랫배)로 복부 라인을 완성합니다.',
+        accentHex: '#d97706',
+        bgTint: '#fffbeb',
+        headerBg: 'bg-amber-600 text-white',
+        cardBorder: 'border-amber-200',
+        badgeClass: 'bg-amber-50 text-amber-700 border-amber-200',
+        dotClass: 'bg-amber-500',
+        barClass: 'bg-amber-500',
+        exercises: [
+          {
+            name: '체스트프레스 머신 (가슴)',
+            target: '대흉근 · 전면 삼각근',
+            weight: 25, sets: 4, reps: 12, unit: '회', completed: true,
+            svgKey: 'chest_press',
+            tip: '손잡이가 가슴 중앙선에 오도록 의자를 조절하고, 어깨가 앞으로 말리지 않게 밀어냅니다.'
+          },
+          {
+            name: 'Incline Chest Press (인클라인 체스트프레스)',
+            target: '대흉근 상부 · 전면 삼각근 (가슴 윗선)',
+            weight: 20, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'incline_press',
+            tip: '등받이를 30~45도로 맞추고 손잡이가 쇄골~가슴 윗부분 높이에 오도록 앉습니다. 어깨를 뒤로 고정한 채 위쪽 앞으로 밀어냅니다.'
+          },
+          {
+            name: 'Pec Deck Fly (펙덱 플라이)',
+            target: '대흉근 안쪽 (가슴 모아주기)',
+            weight: 20, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'pec_deck',
+            tip: '팔꿈치를 살짝 굽힌 각도를 유지한 채 큰 나무를 껴안듯 가슴 중앙으로 모아줍니다.'
+          },
+          {
+            name: 'Cable Pushdown (케이블 푸쉬다운)',
+            target: '상완삼두근 (팔 뒤쪽)',
+            weight: 15, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'pushdown',
+            tip: '팔꿈치를 옆구리에 고정한 채 팔뚝만 아래로 끝까지 펴서 팔 뒤쪽을 수축합니다.'
+          },
+          {
+            name: 'Overhead Triceps Extension (오버헤드 트라이셉스)',
+            target: '상완삼두근 장두 (팔 뒤쪽 두께)',
+            weight: 10, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'overhead_triceps',
+            tip: '케이블(또는 덤벨)을 머리 뒤에서 잡고 팔꿈치를 귀 옆에 고정한 채 팔뚝만 위로 폅니다. 삼두 장두가 길게 늘어나는 느낌으로 천천히 내리세요.'
+          },
+          {
+            name: 'Biceps Curl (바이셉스 컬)',
+            target: '상완이두근 (팔 앞쪽)',
+            weight: 8, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'bicep_curl',
+            tip: '몸통 반동 없이 팔꿈치를 옆구리에 고정하고 덤벨을 어깨 쪽으로 천천히 감아 올립니다.'
+          },
+          {
+            name: '사이드 힐터치 (옆구리 뱃살)',
+            target: '외복사근 · 내복사근 · 옆구리',
+            weight: 0, sets: 3, reps: 24, unit: '회', completed: true,
+            svgKey: 'side_heel_touch',
+            tip: '천장을 보고 누워 무릎을 세우고 어깨를 살짝 든 상태에서, 허리가 꺾이지 않게 상체를 좌우 옆으로 굽혀 같은 쪽 발뒤꿈치를 번갈아 터치합니다 (좌우 12회씩).'
+          },
+          {
+            name: '크런치 (윗배 뱃살 집중)',
+            target: '복직근 상부 · 윗배 라인',
+            weight: 0, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'crunch',
+            tip: '목을 손으로 당기지 말고 숨을 내쉬며 갈비뼈를 골반 쪽으로 말아 올려 상복부를 쥐어짭니다.'
+          },
+          {
+            name: '레그레이즈 (아랫배 뱃살 집중)',
+            target: '복직근 하부 · 아랫배 탄력',
+            weight: 0, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'leg_raise',
+            tip: '허리가 바닥에서 뜨지 않는 범위까지만 다리를 내렸다가 아랫배 힘으로 천천히 들어 올립니다.'
+          }
+        ]
+      },
+      FRI: {
+        code: 'FRI',
+        label: '금요일 루틴',
+        shortLabel: '금(하체 뒤·아랫배)',
+        part: '하체 뒷면 · 내전근·외전근 + 아랫배·복부 뱃살',
+        goalDesc: 'Leg Press(발 위쪽), Seated Leg Curl, Hip Adductor, Hip Abductor로 하체 뒷면과 안쪽·바깥쪽을 보강하고 레그레이즈(아랫배)·바이시클 크런치·마운틴 클라이머(유산소)로 아랫배와 복부 전체를 태웁니다.',
+        accentHex: '#7c3aed',
+        bgTint: '#faf5ff',
+        headerBg: 'bg-purple-600 text-white',
+        cardBorder: 'border-purple-200',
+        badgeClass: 'bg-purple-50 text-purple-700 border-purple-200',
+        dotClass: 'bg-purple-500',
+        barClass: 'bg-purple-600',
+        exercises: [
+          {
+            name: 'Leg Press (레그프레스 · 발 위쪽)',
+            target: '둔근(엉덩이) · 햄스트링',
+            weight: 70, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'leg_press',
+            tip: '화요일보다 발을 발판 위쪽에 넓게 배치하고 뒤꿈치로 밀어 엉덩이와 뒷벅지를 자극합니다.'
+          },
+          {
+            name: 'Seated Leg Curl (시티드 레그컬)',
+            target: '햄스트링 (허벅지 뒤)',
+            weight: 25, sets: 3, reps: 12, unit: '회', completed: true,
+            svgKey: 'seated_leg_curl',
+            tip: '허벅지 위쪽 패드를 단단히 고정한 채 발뒤꿈치를 의자 아래쪽으로 끝까지 접어 당깁니다.'
+          },
+          {
+            name: 'Hip Adductor (힙 어덕터)',
+            target: '내전근 (허벅지 안쪽 마무리)',
+            weight: 35, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'hip_adductor',
+            tip: '반동 없이 허벅지 안쪽 근육을 이용해 양 다리를 부드럽게 모았다가 천천히 벌립니다.'
+          },
+          {
+            name: 'Hip Abductor (힙 어브덕터)',
+            target: '외전근 · 중둔근 (엉덩이 옆·바깥쪽)',
+            weight: 35, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'hip_abductor',
+            tip: '등받이에 허리를 붙이고 무릎 바깥 패드를 엉덩이 옆 근육 힘으로 천천히 벌린 뒤 1초 멈추세요. 내전(어덕터)과 번갈아 하면 엉덩이 라인이 균형 있게 잡힙니다.'
+          },
+          {
+            name: '레그레이즈 (아랫배 뱃살 집중)',
+            target: '복직근 하부 · 아랫배 탄력',
+            weight: 0, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'leg_raise',
+            tip: '허리가 바닥에서 뜨지 않는 범위까지만 다리를 내렸다가 아랫배 힘으로 천천히 들어 올립니다.'
+          },
+          {
+            name: '바이시클 크런치 (복부 전체 연소)',
+            target: '상·하복부 + 외복사근 동시 자극',
+            weight: 0, sets: 3, reps: 20, unit: '회', completed: true,
+            svgKey: 'bicycle_crunch',
+            tip: '자전거를 타듯 다리를 교차하면서 오른쪽 팔꿈치와 왼쪽 무릎이 서로 가까워지도록 상체를 비틉니다.'
+          },
+          {
+            name: '마운틴 클라이머 (뱃살 유산소 코어)',
+            target: '전신 칼로리 소모 · 하복부',
+            weight: 0, sets: 3, reps: 30, unit: '초', completed: true,
+            svgKey: 'mountain_climber',
+            tip: '플랭크 자세에서 엉덩이가 들썩이지 않게 고정하고 무릎을 가슴 쪽으로 빠르게 번갈아 당깁니다.'
+          }
+        ]
+      },
+      CORE: {
+        code: 'CORE',
+        label: '🔥 뱃살빼기 루틴',
+        shortLabel: '뱃살빼기(코어)',
+        part: '복부 전체 · 옆구리 · 유산소성 코어 서킷',
+        goalDesc: '수요일이나 주말, 또는 근력 운동 후 10~15분 추가로 수행하는 뱃살 연소 & 복부 코어 집중 루틴입니다.',
+        accentHex: '#e11d48',
+        bgTint: '#fff1f2',
+        headerBg: 'bg-rose-600 text-white',
+        cardBorder: 'border-rose-200',
+        badgeClass: 'bg-rose-50 text-rose-700 border-rose-200',
+        dotClass: 'bg-rose-500',
+        barClass: 'bg-rose-600',
+        exercises: [
+          {
+            name: 'Plank (플랭크)',
+            target: '복횡근 (배 둘레 코르셋 근육)',
+            weight: 0, sets: 3, reps: 45, unit: '초', completed: true,
+            svgKey: 'plank',
+            tip: '배를 홀쭉하게 집어넣는 느낌(드로잉)으로 버텨야 아랫배가 나오는 것을 막아줍니다.'
+          },
+          {
+            name: '사이드 힐터치 (옆구리 뱃살)',
+            target: '외복사근 · 내복사근 · 옆구리',
+            weight: 0, sets: 3, reps: 24, unit: '회', completed: true,
+            svgKey: 'side_heel_touch',
+            tip: '천장을 보고 누워 무릎을 세우고 어깨를 살짝 든 상태에서, 허리가 꺾이지 않게 상체를 좌우 옆으로 굽혀 같은 쪽 발뒤꿈치를 번갈아 터치합니다 (좌우 12회씩).'
+          },
+          {
+            name: '바이시클 크런치 (복부 전체 연소)',
+            target: '상·하복부 + 외복사근 동시 자극',
+            weight: 0, sets: 3, reps: 20, unit: '회', completed: true,
+            svgKey: 'bicycle_crunch',
+            tip: '자전거를 타듯 다리를 교차하면서 오른쪽 팔꿈치와 왼쪽 무릎이 서로 가까워지도록 상체를 비틉니다.'
+          },
+          {
+            name: '마운틴 클라이머 (뱃살 유산소 코어)',
+            target: '전신 칼로리 소모 · 하복부',
+            weight: 0, sets: 3, reps: 30, unit: '초', completed: true,
+            svgKey: 'mountain_climber',
+            tip: '플랭크 자세에서 엉덩이가 들썩이지 않게 고정하고 무릎을 가슴 쪽으로 빠르게 번갈아 당깁니다.'
+          },
+          {
+            name: '레그레이즈 (아랫배 뱃살 집중)',
+            target: '하복부 (아랫배 뱃살)',
+            weight: 0, sets: 3, reps: 15, unit: '회', completed: true,
+            svgKey: 'leg_raise',
+            tip: '손을 엉덩이 아래에 받쳐 허리를 보호한 채 다리를 내릴 때 천천히 버티며 내려옵니다.'
+          }
+        ]
+      },
+      CUSTOM: {
+        code: 'CUSTOM',
+        label: '자유 루틴',
+        shortLabel: '자유/기타',
+        part: '자유 구성 근력 운동',
+        goalDesc: '컨디션에 맞춰 자유롭게 종목을 구성해 기록합니다.',
+        accentHex: '#475569',
+        bgTint: '#f8fafc',
+        headerBg: 'bg-slate-700 text-white',
+        cardBorder: 'border-slate-200',
+        badgeClass: 'bg-slate-100 text-slate-700 border-slate-200',
+        dotClass: 'bg-slate-500',
+        barClass: 'bg-slate-600',
+        exercises: [
+          { name: '', weight: 0, sets: 3, reps: 12, unit: '회', completed: true }
+        ]
+      }
+    };
+
+    // 원클릭 추가용 22종 전체 프리셋 목록
+    const QUICK_PICK_EXERCISES = [
+      { cat: 'UPPER', name: 'Lat Pulldown (랫풀다운)', weight: 30, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Seated Row (시티드 로우)', weight: 25, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Shoulder Press (숄더프레스)', weight: 15, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Rear Deltoid Fly (리어 델토이드)', weight: 15, sets: 3, reps: 15, unit: '회' },
+      { cat: 'UPPER', name: 'Pec Deck Fly (펙덱 플라이)', weight: 20, sets: 3, reps: 12, unit: '회' },
+      { cat: 'LOWER', name: 'Leg Press (레그프레스)', weight: 70, sets: 3, reps: 12, unit: '회' },
+      { cat: 'LOWER', name: 'Leg Extension (레그익스텐션)', weight: 30, sets: 3, reps: 15, unit: '회' },
+      { cat: 'LOWER', name: 'Seated Leg Curl (시티드 레그컬)', weight: 25, sets: 3, reps: 12, unit: '회' },
+      { cat: 'LOWER', name: 'Hip Adductor (힙 어덕터)', weight: 35, sets: 3, reps: 15, unit: '회' },
+      { cat: 'LOWER', name: 'Hip Abductor (힙 어브덕터)', weight: 35, sets: 3, reps: 15, unit: '회' },
+      { cat: 'UPPER', name: 'Cable Pushdown (케이블 푸쉬다운)', weight: 15, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Lateral Raise (사이드 레터럴 레이즈)', weight: 4, sets: 3, reps: 15, unit: '회' },
+      { cat: 'UPPER', name: 'Incline Chest Press (인클라인 체스트프레스)', weight: 20, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Overhead Triceps Extension (오버헤드 트라이셉스)', weight: 10, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Hammer Curl (해머 컬)', weight: 8, sets: 3, reps: 12, unit: '회' },
+      { cat: 'UPPER', name: 'Biceps Curl (바이셉스 컬)', weight: 8, sets: 3, reps: 12, unit: '회' },
+      { cat: 'CORE', name: '사이드 힐터치 (옆구리 뱃살)', weight: 0, sets: 3, reps: 24, unit: '회' },
+      { cat: 'CORE', name: 'Plank (플랭크)', weight: 0, sets: 3, reps: 45, unit: '초' },
+      { cat: 'CORE', name: '바이시클 크런치 (복부 전체 연소)', weight: 0, sets: 3, reps: 20, unit: '회' },
+      { cat: 'CORE', name: '마운틴 클라이머 (뱃살 유산소 코어)', weight: 0, sets: 3, reps: 30, unit: '초' },
+      { cat: 'CORE', name: '레그레이즈 (아랫배 뱃살 집중)', weight: 0, sets: 3, reps: 15, unit: '회' },
+      { cat: 'CORE', name: '크런치 (윗배 뱃살 집중)', weight: 0, sets: 3, reps: 15, unit: '회' }
+    ];
+
+    let workoutRecords = [];
+    let planOverrides = {};   // 가이드 화면에서 직접 수정한 종목별 값 {종목명: {weight, sets, reps}}
+    let editingGuide = null;  // 가이드 카드 수정 중인 항목 {code, idx}
+    let activeGuideDay = getDefaultGuideDay();
+    let currentYear = new Date().getFullYear();
+    let currentMonth = new Date().getMonth();
+    let selectedDateStr = formatDateYMD(new Date());
+    let historyFilter = 'ALL';
+
+    // =========================================================================
+    // 3. 유틸리티 함수
+    // =========================================================================
+    function getDefaultGuideDay() {
+      const day = new Date().getDay(); // 0:일, 1:월, 2:화, 3:수, 4:목, 5:금, 6:토
+      if (day === 1) return 'MON';
+      if (day === 2) return 'TUE';
+      if (day === 4) return 'THU';
+      if (day === 5) return 'FRI';
+      return 'ALL'; // 수·토·일은 전체보기
+    }
+
+    function markTodayGuidePill() {
+      const todayCode = getDefaultGuideDay();
+      if (todayCode === 'ALL') return;
+      const pill = document.getElementById(`guide-pill-${todayCode}`);
+      if (!pill || pill.querySelector('.today-badge')) return;
+      const badge = document.createElement('span');
+      badge.className = 'today-badge absolute -top-2 right-2 bg-slate-900 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-full shadow-xs';
+      badge.textContent = '오늘';
+      pill.appendChild(badge);
+    }
+
+    function formatDateYMD(dateObj) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+      const d = String(dateObj.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function parseYMD(ymdStr) {
+      const [y, m, d] = ymdStr.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function formatKoreanDate(ymdStr) {
+      const d = parseYMD(ymdStr);
+      const days = ['일', '월', '화', '수', '목', '금', '토'];
+      return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+    }
+
+    function getRoutineCodeByDate(ymdStr) {
+      const day = parseYMD(ymdStr).getDay();
+      if (day === 1) return 'MON';
+      if (day === 2) return 'TUE';
+      if (day === 3) return 'CORE';
+      if (day === 4) return 'THU';
+      if (day === 5) return 'FRI';
+      return 'CORE';
+    }
+
+    function getCurrentWeekRange() {
+      const now = new Date();
+      const day = now.getDay();
+      const diffToMon = day === 0 ? -6 : 1 - day;
+      const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() + diffToMon);
+      const sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
+      return { start: formatDateYMD(monday), end: formatDateYMD(sunday) };
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      document.getElementById('toast-message').textContent = msg;
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+        box.classList.remove('flex');
+      }, 2600);
+    }
+
+    function showConfirm(title, desc, onConfirm) {
+      const dialog = document.getElementById('confirm-dialog');
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-desc').textContent = desc;
+      dialog.classList.remove('hidden');
+      dialog.classList.add('flex');
+
+      const cancelBtn = document.getElementById('confirm-cancel-btn');
+      const okBtn = document.getElementById('confirm-ok-btn');
+
+      const cleanup = () => {
+        dialog.classList.add('hidden');
+        dialog.classList.remove('flex');
+        cancelBtn.onclick = null;
+        okBtn.onclick = null;
+      };
+
+      cancelBtn.onclick = cleanup;
+      okBtn.onclick = () => {
+        cleanup();
+        onConfirm();
+      };
+    }
+
+    // =========================================================================
+    // 4. 메인 2단 탭 전환 & 루틴 가이드 렌더링
+    // =========================================================================
+    function switchMainTab(tabName) {
+      ['guide', 'tracker'].forEach(t => {
+        const sec = document.getElementById(`section-${t}`);
+        const btn = document.getElementById(`main-tab-${t}`);
+        if (t === tabName) {
+          sec.classList.remove('hidden');
+          btn.classList.add('main-nav-active');
+          btn.classList.remove('text-slate-600', 'hover:bg-white/70');
+        } else {
+          sec.classList.add('hidden');
+          btn.classList.remove('main-nav-active');
+          btn.classList.add('text-slate-600', 'hover:bg-white/70');
+        }
+      });
+      lucide.createIcons();
+    }
+
+    function selectGuideDay(dayCode) {
+      activeGuideDay = dayCode;
+      editingGuide = null;
+      const pillStyles = {
+        MON: 'relative border-2 border-indigo-600 bg-indigo-50 text-indigo-900 day-pill-active',
+        TUE: 'relative border-2 border-emerald-600 bg-emerald-50 text-emerald-900 day-pill-active',
+        THU: 'relative border-2 border-amber-500 bg-amber-50 text-amber-900 day-pill-active',
+        FRI: 'relative border-2 border-purple-600 bg-purple-50 text-purple-900 day-pill-active',
+        CORE: 'relative border-2 border-rose-600 bg-rose-50 text-rose-900 day-pill-active',
+        ALL: 'relative border-2 border-slate-800 bg-slate-100 text-slate-900 day-pill-active'
+      };
+
+      ['MON', 'TUE', 'THU', 'FRI', 'CORE', 'ALL'].forEach(code => {
+        const el = document.getElementById(`guide-pill-${code}`);
+        if (!el) return;
+        if (code === dayCode) {
+          el.className = `p-2.5 sm:p-3 rounded-2xl text-center transition cursor-pointer ${pillStyles[code]}`;
+        } else {
+          el.className = 'relative p-2.5 sm:p-3 rounded-2xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-center transition cursor-pointer';
+        }
+      });
+
+      renderGuideCards();
+    }
+
+    // ---- 가이드 화면: 값 수정 / 오늘 기록 ----
+    function startGuideEdit(code, idx) {
+      editingGuide = { code, idx };
+      renderGuideCards();
+    }
+
+    function cancelGuideEdit() {
+      editingGuide = null;
+      renderGuideCards();
+    }
+
+    function saveGuideEdit(code, idx, andRecord = false) {
+      const ex = ROUTINE_META[code].exercises[idx];
+      const w = parseFloat(document.getElementById('guide-edit-weight').value);
+      const st = parseInt(document.getElementById('guide-edit-sets').value, 10);
+      const rp = parseInt(document.getElementById('guide-edit-reps').value, 10);
+      if (isNaN(w) || w < 0 || !(st >= 1 && st <= 20) || !(rp >= 1 && rp <= 300)) {
+        showToast('무게(0 이상), 세트(1~20), 횟수(1~300)를 확인해 주세요.');
+        return;
+      }
+      planOverrides[ex.name.trim()] = { weight: w, sets: st, reps: rp };
+      savePlanOverrides();
+      editingGuide = null;
+      renderGuideCards();
+      if (andRecord) {
+        recordExerciseToday(code, idx);
+      } else {
+        showToast('수정한 값이 저장되었습니다.');
+      }
+    }
+
+    // 오늘 날짜 기록에 이 종목이 이미 있으면 그 항목을 돌려줌
+    function getTodayExerciseEntry(name) {
+      const today = formatDateYMD(new Date());
+      const key = (name || '').trim();
+      for (const r of workoutRecords) {
+        if (r.date !== today) continue;
+        const e = (r.exercises || []).find(x => (x.name || '').trim() === key);
+        if (e) return e;
+      }
+      return null;
+    }
+
+    // 가이드의 종목 하나를 현재 계획값(무게·세트·횟수)으로 '오늘' 기록에 바로 반영
+    function recordExerciseToday(code, idx) {
+      const ex0 = ROUTINE_META[code].exercises[idx];
+      const planned = getPlanned(ex0, getLastValueMap());
+      const entry = {
+        name: ex0.name.trim(),
+        weight: Number(planned.weight) || 0,
+        sets: Number(planned.sets) || 1,
+        reps: Number(planned.reps) || 1,
+        unit: planned.unit || ex0.unit || '회',
+        completed: true
+      };
+
+      const today = formatDateYMD(new Date());
+      const todays = workoutRecords.filter(r => r.date === today);
+      // 이미 이 종목이 있는 기록 > 같은 루틴 기록 > 오늘의 다른 기록 > 새 기록
+      let rec = todays.find(r => (r.exercises || []).some(e => (e.name || '').trim() === entry.name))
+             || todays.find(r => r.routineType === code)
+             || todays[todays.length - 1];
+      let updated = false;
+
+      if (rec) {
+        rec.exercises = rec.exercises || [];
+        const i = rec.exercises.findIndex(e => (e.name || '').trim() === entry.name);
+        if (i >= 0) {
+          rec.exercises[i] = { ...rec.exercises[i], ...entry };
+          updated = true;
+        } else {
+          rec.exercises.push(entry);
+        }
+      } else {
+        workoutRecords.push({
+          id: 'rec_' + Date.now(),
+          date: today,
+          routineType: code,
+          walk: false,
+          note: '',
+          exercises: [entry]
+        });
+      }
+
+      delete planOverrides[entry.name];
+      savePlanOverrides();
+      saveRecordsToStorage();
+      refreshAllViews();
+
+      const detail = `${entry.weight > 0 ? entry.weight + 'kg × ' : ''}${entry.sets}세트 × ${entry.reps}${entry.unit}`;
+      showToast(`${entry.name.split(' (')[0]} ${updated ? '오늘 기록을 수정했어요' : '오늘 기록 완료'} · ${detail}`);
+    }
+
+    function resetGuideEdit(code, idx) {
+      const ex = ROUTINE_META[code].exercises[idx];
+      delete planOverrides[ex.name.trim()];
+      savePlanOverrides();
+      editingGuide = null;
+      renderGuideCards();
+      showToast('수정값을 초기화했습니다.');
+    }
+
+    // 가이드에서 바로 '오늘' 날짜로 기록 (달력에서 다른 날짜를 골라 둔 상태여도 오늘로 기록)
+    function recordTodayFromGuide(code) {
+      editingGuide = null;
+      openRecordModal(formatDateYMD(new Date()), code);
+    }
+
+    function renderGuideCards() {
+      const lastMap = getLastValueMap();
+      const container = document.getElementById('guide-cards-container');
+      const daysToShow = activeGuideDay === 'ALL' ? ['MON', 'TUE', 'THU', 'FRI', 'CORE'] : [activeGuideDay];
+
+      const upperTipHtml = (daysToShow.includes('MON') || daysToShow.includes('THU')) ? `
+        <div class="bg-indigo-50 border border-indigo-200 rounded-3xl p-4 sm:p-5">
+          <h3 class="text-sm sm:text-base font-extrabold text-indigo-900 mb-2">💪 상체 근성장 포인트 (월·목)</h3>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-indigo-900/90 leading-relaxed">
+            <li>📈 <b>점진적 과부하</b> — 모든 세트에서 목표 횟수를 채웠다면 다음 운동엔 무게를 +1~2.5kg 올립니다. 기록 화면에 지난 기록과 함께 안내가 떠요.</li>
+            <li>🔥 <b>8~12회 범위</b> — 마지막 2~3회가 버거운 무게를 고르고, 내릴 때는 2~3초에 걸쳐 천천히 내립니다.</li>
+            <li>⏱ <b>휴식 60~90초</b> — 세트 사이 너무 오래 쉬지 말고, 큰 근육(등·가슴·어깨) 종목을 먼저, 팔 종목은 뒤에 합니다.</li>
+            <li>🍗 <b>회복</b> — 매 끼니 단백질을 챙기고 수면 시간을 확보하세요. 근육은 쉬는 동안 자랍니다.</li>
+          </ul>
+        </div>` : '';
+
+      container.innerHTML = upperTipHtml + daysToShow.map(code => {
+        const meta = ROUTINE_META[code];
+        const cardsHtml = meta.exercises.map((ex0, idx) => {
+          const ex = getPlanned(ex0, lastMap);
+          const isEditing = !!editingGuide && editingGuide.code === code && editingGuide.idx === idx;
+          const weightTxt = Number(ex.weight) > 0 ? `${ex.weight}kg · ` : '맨몸 · ';
+          const todayEntry = getTodayExerciseEntry(ex.name);
+          const todayTxt = todayEntry
+            ? `${Number(todayEntry.weight) > 0 ? todayEntry.weight + 'kg · ' : ''}${todayEntry.sets}세트 × ${todayEntry.reps}${todayEntry.unit || ''}`
+            : '';
+          const recBtnHtml = isEditing ? '' : (todayEntry ? `
+              <button type="button" onclick="recordExerciseToday('${code}', ${idx})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 hover:bg-emerald-100 active:scale-95 text-xs font-extrabold transition cursor-pointer">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i><span>기록됨 · 현재 값으로 다시 반영</span>
+              </button>` : `
+              <button type="button" onclick="recordExerciseToday('${code}', ${idx})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white text-xs font-extrabold transition cursor-pointer">
+                <i data-lucide="check" class="w-4 h-4"></i><span>오늘 기록하기</span>
+              </button>`);
+          const srcTxt = ex.planSource === 'edit' ? '✏️ 직접 수정한 값'
+                       : ex.planSource === 'last' ? '📝 마지막 기록 기준' : '기본 설정값';
+          const editorHtml = isEditing ? `
+              <div class="bg-white border border-indigo-200 rounded-xl p-3 space-y-2">
+                <div class="grid grid-cols-3 gap-2">
+                  <label class="flex items-center bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5">
+                    <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">무게</span>
+                    <input id="guide-edit-weight" type="number" step="0.5" min="0" value="${ex.weight ?? 0}" class="w-full text-right text-sm font-bold text-slate-800 bg-transparent focus:outline-none" />
+                    <span class="text-[11px] text-slate-500 ml-1">kg</span>
+                  </label>
+                  <label class="flex items-center bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5">
+                    <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">세트</span>
+                    <input id="guide-edit-sets" type="number" min="1" max="20" value="${ex.sets ?? 3}" class="w-full text-right text-sm font-bold text-slate-800 bg-transparent focus:outline-none" />
+                  </label>
+                  <label class="flex items-center bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5">
+                    <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">목표</span>
+                    <input id="guide-edit-reps" type="number" min="1" max="300" value="${ex.reps ?? 12}" class="w-full text-right text-sm font-bold text-slate-800 bg-transparent focus:outline-none" />
+                    <span class="text-[11px] text-slate-500 ml-1">${escapeHtml(ex.unit || '회')}</span>
+                  </label>
+                </div>
+                <div class="flex items-center justify-end gap-2">
+                  ${planOverrides[(ex.name || '').trim()] ? `<button type="button" onclick="resetGuideEdit('${code}', ${idx})" class="mr-auto text-[11px] font-bold text-slate-500 hover:text-rose-600 cursor-pointer">수정값 초기화</button>` : ''}
+                  <button type="button" onclick="cancelGuideEdit()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold cursor-pointer">취소</button>
+                  <button type="button" onclick="saveGuideEdit('${code}', ${idx})" class="px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">저장</button>
+                  <button type="button" onclick="saveGuideEdit('${code}', ${idx}, true)" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">저장하고 오늘 기록</button>
+                </div>
+              </div>` : '';
+          return `
+          <div class="p-4 rounded-2xl border border-slate-200/90 bg-white hover:shadow-md transition flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <div class="w-full sm:w-32 h-24 rounded-xl overflow-hidden shrink-0 border border-slate-100">
+              ${getExerciseIllustrationSVG(ex.svgKey, meta.accentHex, meta.bgTint)}
+            </div>
+
+            <div class="flex-1 min-w-0 space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-5 h-5 rounded-md ${meta.headerBg} text-[11px] font-extrabold flex items-center justify-center shrink-0">${idx + 1}</span>
+                  <h4 class="text-sm sm:text-base font-extrabold text-slate-900">${escapeHtml(ex.name)}</h4>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-xs sm:text-sm font-extrabold px-2.5 py-1 rounded-lg border ${meta.badgeClass}">
+                    ${weightTxt}${ex.sets}세트 × ${ex.reps}${ex.unit}
+                  </span>
+                  <button type="button" onclick="startGuideEdit('${code}', ${idx})" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer" title="무게·세트·횟수 수정">
+                    <i data-lucide="pencil" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="text-xs font-bold text-slate-500">
+                타겟 부위: <span class="text-slate-700">${escapeHtml(ex.target)}</span>
+                <span class="ml-1 text-[11px] font-semibold text-slate-400">· ${srcTxt}</span>
+              </div>
+              ${editorHtml}
+
+              <p class="text-xs text-slate-600 leading-relaxed bg-slate-50 px-3 py-2 rounded-xl">
+                💡 ${escapeHtml(ex.tip)}
+              </p>
+
+              <div class="flex flex-wrap items-center justify-end gap-2 pt-0.5">
+                ${todayEntry ? `<span class="mr-auto text-[11px] font-semibold text-emerald-600">✓ 오늘 기록: ${escapeHtml(todayTxt)}</span>` : ''}
+                ${recBtnHtml}
+              </div>
+            </div>
+          </div>
+        `;
+        }).join('');
+
+        return `
+          <div class="bg-white rounded-3xl border ${meta.cardBorder} shadow-sm overflow-hidden">
+            <div class="${meta.headerBg} px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-bold opacity-85">${meta.label}</div>
+                <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">${meta.part}</h3>
+                <p class="text-xs opacity-90 mt-1">${meta.goalDesc}</p>
+              </div>
+              <button onclick="recordTodayFromGuide('${code}')" class="bg-white text-slate-900 hover:bg-slate-100 active:scale-95 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-xl shadow-sm transition inline-flex items-center gap-1.5 cursor-pointer">
+                <i data-lucide="edit-3" class="w-4 h-4"></i>
+                <span>오늘 운동으로 기록</span>
+              </button>
+            </div>
+
+            <div class="p-4 sm:p-5 space-y-3 bg-slate-50/40">
+              ${cardsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 5. 저장소(localStorage) & 대시보드/달력/리스트 로직
+    // =========================================================================
+    // 가이드에서 수정한 값 저장 (기록을 저장하면 그 종목의 수정값은 '마지막 기록'으로 대체됨)
+    const PLAN_STORAGE_KEY = STORAGE_KEY + '_plan';
+
+    function loadPlanOverrides() {
+      try {
+        const raw = localStorage.getItem(PLAN_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        planOverrides = (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
+      } catch (e) {
+        planOverrides = {};
+      }
+    }
+
+    function savePlanOverrides() {
+      try {
+        localStorage.setItem(PLAN_STORAGE_KEY, JSON.stringify(planOverrides));
+      } catch (e) {
+        showToast('브라우저 저장 공간 오류로 저장하지 못했습니다.');
+      }
+    }
+
+    // 종목의 '오늘 계획값' = 가이드에서 직접 수정한 값 > 마지막 기록값 > 기본값
+    function getPlanned(ex, lastMap) {
+      const key = (ex.name || '').trim();
+      const ov = planOverrides[key];
+      const base = applyLastValues({ ...ex }, lastMap);
+      if (!ov) return { ...base, planSource: lastMap[key] ? 'last' : 'default' };
+      return { ...base, weight: ov.weight, sets: ov.sets, reps: ov.reps, planSource: 'edit' };
+    }
+
+    // 'Fly / Rear Deltoid' 한 이름으로 섞여 있던 두 종목을 분리 (기존 기록도 새 이름으로 이전)
+    const EXERCISE_RENAMES = {
+      'Fly / Rear Deltoid (리어 델토이드)': 'Rear Deltoid Fly (리어 델토이드)',
+      'Fly / Rear Deltoid (펙덱 플라이)': 'Pec Deck Fly (펙덱 플라이)',
+      'Fly / Rear Deltoid (플라이/후면어깨)': 'Rear Deltoid Fly (리어 델토이드)',
+      '바이시클 크런치 (뱃살)': '바이시클 크런치 (복부 전체 연소)',
+      '마운틴 클라이머 (뱃살)': '마운틴 클라이머 (뱃살 유산소 코어)',
+      '레그레이즈 (아랫배)': '레그레이즈 (아랫배 뱃살 집중)',
+      '레그레이즈 (아랫배 집중)': '레그레이즈 (아랫배 뱃살 집중)'
+    };
+
+    function migrateExerciseNames() {
+      let changed = false;
+      workoutRecords.forEach(rec => {
+        (rec.exercises || []).forEach(ex => {
+          const key = (ex.name || '').trim();
+          let to = EXERCISE_RENAMES[key];
+          if (key === 'Fly / Rear Deltoid (플라이/후면어깨)' && rec.routineType === 'THU') {
+            to = 'Pec Deck Fly (펙덱 플라이)';
+          }
+          if (to) { ex.name = to; changed = true; }
+        });
+      });
+      if (changed) saveRecordsToStorage();
+    }
+
+    function loadRecords() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        workoutRecords = raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        workoutRecords = [];
+      }
+      migrateExerciseNames();
+      loadPlanOverrides();
+    }
+
+    function saveRecordsToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(workoutRecords));
+      } catch (e) {
+        showToast('브라우저 저장 공간 오류로 저장하지 못했습니다.');
+      }
+    }
+
+    function calculateRecordStats(record) {
+      let completedSets = 0;
+      let volume = 0;
+      let completedExercises = 0;
+
+      (record.exercises || []).forEach(ex => {
+        if (ex.completed) {
+          completedExercises += 1;
+          const sets = Number(ex.sets) || 0;
+          const reps = Number(ex.reps) || 0;
+          const weight = Number(ex.weight) || 0;
+          completedSets += sets;
+          if (ex.unit !== '초') {
+            volume += weight * reps * sets;
+          }
+        }
+      });
+
+      return { completedSets, volume, completedExercises, totalExercises: (record.exercises || []).length };
+    }
+
+    function renderDashboard() {
+      const weekRange = getCurrentWeekRange();
+      const uniqueDates = new Set();
+      const weekDates = new Set();
+      let walkDays = 0;
+      let totalSets = 0;
+      let totalVolume = 0;
+
+      const splitCounts = { MON: 0, TUE: 0, THU: 0, FRI: 0, CORE: 0 };
+      const sorted = [...workoutRecords].sort((a, b) => b.date.localeCompare(a.date));
+
+      sorted.forEach(rec => {
+        uniqueDates.add(rec.date);
+        if (rec.date >= weekRange.start && rec.date <= weekRange.end) {
+          weekDates.add(rec.date);
+        }
+        if (rec.walk) walkDays += 1;
+        if (splitCounts.hasOwnProperty(rec.routineType)) {
+          splitCounts[rec.routineType] += 1;
+        }
+        const stats = calculateRecordStats(rec);
+        totalSets += stats.completedSets;
+        totalVolume += stats.volume;
+      });
+
+      const weekCount = weekDates.size;
+      const weekPct = Math.min(100, Math.round((weekCount / 4) * 100));
+      document.getElementById('stat-week-count').textContent = weekCount;
+      document.getElementById('stat-week-pct').textContent = `${weekPct}%`;
+      document.getElementById('stat-week-bar').style.width = `${weekPct}%`;
+
+      document.getElementById('stat-total-days').textContent = `${uniqueDates.size}일`;
+      document.getElementById('stat-walk-days').textContent = walkDays;
+      document.getElementById('stat-last-date').textContent = sorted.length > 0
+        ? `최근 운동: ${formatKoreanDate(sorted[0].date)}`
+        : '최근 운동: 아직 기록이 없습니다';
+
+      document.getElementById('stat-total-sets').textContent = totalSets.toLocaleString();
+      document.getElementById('stat-total-volume').textContent = totalVolume.toLocaleString();
+
+      const splitGrid = document.getElementById('split-progress-grid');
+      const totalSplitSum = Object.values(splitCounts).reduce((a, b) => a + b, 0) || 1;
+      const codes = ['MON', 'TUE', 'THU', 'FRI', 'CORE'];
+
+      splitGrid.innerHTML = codes.map(code => {
+        const meta = ROUTINE_META[code];
+        const count = splitCounts[code];
+        const ratio = Math.round((count / totalSplitSum) * 100);
+        return `
+          <button type="button" onclick="openRecordModal(selectedDateStr, '${code}')" class="text-left p-3.5 rounded-xl border border-slate-200/80 bg-slate-50/70 hover:bg-white hover:shadow-xs transition flex flex-col justify-between cursor-pointer">
+            <div class="flex items-center justify-between gap-1.5 w-full">
+              <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-md border ${meta.badgeClass}">${meta.label}</span>
+              <span class="text-xs sm:text-sm font-extrabold text-slate-800">${count}회</span>
+            </div>
+            <p class="text-xs font-semibold text-slate-600 mt-2 truncate">${meta.part}</p>
+            <div class="w-full bg-slate-200/70 h-1.5 rounded-full mt-2.5 overflow-hidden">
+              <div class="${meta.barClass} h-full rounded-full transition-all duration-500" style="width: ${count > 0 ? Math.max(12, ratio) : 0}%"></div>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function switchSubTab(subName) {
+      ['calendar', 'history', 'pr'].forEach(v => {
+        const sec = document.getElementById(`subview-${v}`);
+        const btn = document.getElementById(`subtab-btn-${v}`);
+        if (v === subName) {
+          sec.classList.remove('hidden');
+          btn.className = 'bg-slate-900 text-white flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap';
+        } else {
+          sec.classList.add('hidden');
+          btn.className = 'text-slate-600 hover:bg-slate-100 flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap';
+        }
+      });
+      lucide.createIcons();
+    }
+
+    function renderCalendar() {
+      document.getElementById('calendar-month-title').textContent = `${currentYear}년 ${currentMonth + 1}월`;
+
+      const firstDay = new Date(currentYear, currentMonth, 1).getDay();
+      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+      const todayStr = formatDateYMD(new Date());
+
+      const recordsByDate = {};
+      workoutRecords.forEach(r => {
+        if (!recordsByDate[r.date]) recordsByDate[r.date] = [];
+        recordsByDate[r.date].push(r);
+      });
+
+      const grid = document.getElementById('calendar-grid');
+      let html = '';
+
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="h-14 sm:h-16 rounded-xl bg-slate-50/50"></div>`;
+      }
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const ymd = `${currentYear}-${String(currentMonth + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+        const dayRecords = recordsByDate[ymd] || [];
+        const isSelected = ymd === selectedDateStr;
+        const isToday = ymd === todayStr;
+
+        let borderClass = isSelected
+          ? 'border-2 border-indigo-600 bg-indigo-50/40 shadow-xs'
+          : 'border border-slate-100 bg-white hover:border-slate-300';
+
+        if (dayRecords.length > 0 && !isSelected) {
+          borderClass = 'border border-indigo-200 bg-indigo-50/20 hover:border-indigo-400';
+        }
+
+        const dotsHtml = dayRecords.map(r => {
+          const meta = ROUTINE_META[r.routineType] || ROUTINE_META.CUSTOM;
+          return `<span class="w-2 h-2 rounded-full ${meta.dotClass}" title="${meta.label}"></span>`;
+        }).join('');
+
+        const hasWalk = dayRecords.some(r => r.walk);
+
+        html += `
+          <button type="button" onclick="selectDate('${ymd}')" class="calendar-day h-14 sm:h-16 p-1.5 rounded-xl flex flex-col items-center justify-between cursor-pointer ${borderClass}">
+            <div class="w-full flex items-center justify-between px-0.5">
+              <span class="text-xs font-bold ${isToday ? 'bg-slate-900 text-white w-5 h-5 rounded-full flex items-center justify-center' : 'text-slate-700'}">${day}</span>
+              ${hasWalk ? '<span class="text-[10px]" title="식후 산책 완료">🚶</span>' : ''}
+            </div>
+            <div class="flex items-center justify-center gap-1 flex-wrap">
+              ${dotsHtml}
+            </div>
+          </button>
+        `;
+      }
+
+      grid.innerHTML = html;
+      renderSelectedDateDetail();
+    }
+
+    function selectDate(ymd) {
+      selectedDateStr = ymd;
+      renderCalendar();
+    }
+
+    function changeMonth(delta) {
+      currentMonth += delta;
+      if (currentMonth < 0) {
+        currentMonth = 11;
+        currentYear -= 1;
+      } else if (currentMonth > 11) {
+        currentMonth = 0;
+        currentYear += 1;
+      }
+      renderCalendar();
+    }
+
+    function goToToday() {
+      const now = new Date();
+      currentYear = now.getFullYear();
+      currentMonth = now.getMonth();
+      selectedDateStr = formatDateYMD(now);
+      renderCalendar();
+    }
+
+    function renderSelectedDateDetail() {
+      document.getElementById('selected-date-title').textContent = formatKoreanDate(selectedDateStr);
+      const container = document.getElementById('selected-date-content');
+      const dayRecords = workoutRecords.filter(r => r.date === selectedDateStr);
+
+      if (dayRecords.length === 0) {
+        container.innerHTML = `
+          <div class="py-10 px-4 text-center rounded-2xl border border-dashed border-slate-200 bg-slate-50/60">
+            <p class="text-sm font-bold text-slate-600">기록된 운동이 없습니다</p>
+            <p class="text-xs text-slate-400 mt-1">휴식일이거나 아직 운동을 입력하지 않으셨어요.</p>
+            <button onclick="openRecordModal('${selectedDateStr}')" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 cursor-pointer">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> 이 날짜 운동 기록하기
+            </button>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = dayRecords.map(rec => {
+        const meta = ROUTINE_META[rec.routineType] || ROUTINE_META.CUSTOM;
+        const stats = calculateRecordStats(rec);
+
+        const exListHtml = (rec.exercises || []).map(ex => `
+          <div class="flex items-center justify-between py-2 px-3 rounded-xl ${ex.completed ? 'bg-slate-50' : 'bg-slate-50/40 opacity-50'}">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-4 h-4 rounded-md flex items-center justify-center text-[10px] font-bold ${ex.completed ? 'bg-indigo-600 text-white' : 'border border-slate-300 text-transparent'}">✓</span>
+              <span class="text-xs font-bold text-slate-800 truncate">${escapeHtml(ex.name || '이름 없는 종목')}</span>
+            </div>
+            <div class="text-xs font-semibold text-slate-600 shrink-0 ml-2">
+              ${ex.weight > 0 ? `<span class="text-indigo-600 font-bold">${ex.weight}kg</span> · ` : ''}${ex.sets}세트 × ${ex.reps}${ex.unit || '회'}
+            </div>
+          </div>
+        `).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-white space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg border ${meta.badgeClass}">${meta.label}</span>
+                ${rec.walk ? '<span class="text-xs font-bold px-2 py-1 rounded-lg bg-emerald-50 text-emerald-700">🚶 식후산책 완료</span>' : ''}
+              </div>
+              <div class="flex items-center gap-1">
+                <button onclick="openEditModal('${rec.id}')" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-indigo-600 cursor-pointer" title="수정">
+                  <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                </button>
+                <button onclick="deleteRecord('${rec.id}')" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 hover:text-rose-600 cursor-pointer" title="삭제">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-slate-900 text-white text-center">
+              <div>
+                <div class="text-[10px] text-slate-400">완료 종목</div>
+                <div class="text-sm font-extrabold">${stats.completedExercises}/${stats.totalExercises}개</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400">총 세트</div>
+                <div class="text-sm font-extrabold text-amber-300">${stats.completedSets}세트</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400">총 볼륨</div>
+                <div class="text-sm font-extrabold text-indigo-300">${stats.volume.toLocaleString()}kg</div>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">${exListHtml}</div>
+
+            ${rec.note ? `<div class="text-xs text-slate-600 bg-amber-50/70 border border-amber-100 px-3 py-2 rounded-xl">📝 ${escapeHtml(rec.note)}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function setHistoryFilter(filterCode) {
+      historyFilter = filterCode;
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        if (btn.dataset.filter === filterCode) {
+          btn.className = 'filter-chip bg-slate-900 text-white px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer';
+        } else {
+          btn.className = 'filter-chip bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer';
+        }
+      });
+      renderHistory();
+    }
+
+    function renderHistory() {
+      const container = document.getElementById('history-list');
+      const keyword = (document.getElementById('history-search').value || '').trim().toLowerCase();
+
+      let filtered = [...workoutRecords].sort((a, b) => b.date.localeCompare(a.date));
+      if (historyFilter !== 'ALL') {
+        filtered = filtered.filter(r => r.routineType === historyFilter);
+      }
+      if (keyword) {
+        filtered = filtered.filter(r => {
+          const inNote = (r.note || '').toLowerCase().includes(keyword);
+          const inEx = (r.exercises || []).some(e => (e.name || '').toLowerCase().includes(keyword));
+          return inNote || inEx;
+        });
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-10 text-center border border-slate-200">
+            <p class="text-sm font-bold text-slate-700">표시할 운동 기록이 없습니다.</p>
+            <p class="text-xs text-slate-400 mt-1">상단의 '오늘 운동 기록' 버튼으로 첫 기록을 남겨보세요!</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(rec => {
+        const meta = ROUTINE_META[rec.routineType] || ROUTINE_META.CUSTOM;
+        const stats = calculateRecordStats(rec);
+
+        const badges = (rec.exercises || []).map(ex => `
+          <span class="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-lg border ${ex.completed ? 'bg-white border-slate-200 text-slate-700' : 'bg-slate-50 border-slate-100 text-slate-400 line-through'}">
+            <span class="font-bold">${escapeHtml(ex.name)}</span>
+            <span class="text-slate-500">${ex.weight > 0 ? ex.weight + 'kg · ' : ''}${ex.sets}×${ex.reps}${ex.unit || '회'}</span>
+          </span>
+        `).join('');
+
+        return `
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-sm sm:text-base font-extrabold text-slate-900">${formatKoreanDate(rec.date)}</span>
+                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-md border ${meta.badgeClass}">${meta.label}</span>
+                ${rec.walk ? '<span class="text-xs font-bold px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700">🚶 식후산책</span>' : ''}
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="text-right">
+                  <span class="text-xs text-slate-400">총 볼륨 </span>
+                  <span class="text-sm font-extrabold text-indigo-600">${stats.volume.toLocaleString()}kg</span>
+                  <span class="text-xs text-slate-400 ml-1.5">(${stats.completedSets}세트)</span>
+                </div>
+                <div class="flex items-center gap-1 border-l border-slate-200 pl-2">
+                  <button onclick="openEditModal('${rec.id}')" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-indigo-600 cursor-pointer" title="수정">
+                    <i data-lucide="pencil" class="w-4 h-4"></i>
+                  </button>
+                  <button onclick="deleteRecord('${rec.id}')" class="p-1.5 rounded-lg text-slate-500 hover:bg-rose-50 hover:text-rose-600 cursor-pointer" title="삭제">
+                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">${badges}</div>
+            ${rec.note ? `<p class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-xl">📝 ${escapeHtml(rec.note)}</p>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function renderPRView() {
+      const container = document.getElementById('pr-grid');
+      const prMap = {};
+      const sortedAsc = [...workoutRecords].sort((a, b) => a.date.localeCompare(b.date));
+
+      sortedAsc.forEach(rec => {
+        (rec.exercises || []).forEach(ex => {
+          if (!ex.completed || !ex.name) return;
+          const key = ex.name.trim();
+          const weight = Number(ex.weight) || 0;
+          const reps = Number(ex.reps) || 0;
+
+          if (!prMap[key]) {
+            prMap[key] = {
+              name: key,
+              maxWeight: weight,
+              maxWeightDate: rec.date,
+              firstWeight: weight,
+              maxReps: reps,
+              unit: ex.unit || '회',
+              totalSessions: 0
+            };
+          }
+
+          const item = prMap[key];
+          item.totalSessions += 1;
+          if (weight >= item.maxWeight) {
+            item.maxWeight = weight;
+            item.maxWeightDate = rec.date;
+          }
+          if (reps > item.maxReps) item.maxReps = reps;
+        });
+      });
+
+      const prList = Object.values(prMap).sort((a, b) => b.totalSessions - a.totalSessions);
+
+      if (prList.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-10 text-center text-sm text-slate-500">
+            아직 완료된 운동 기록이 없습니다. 운동을 기록하면 종목별 최고 중량(PR)이 자동 집계됩니다!
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = prList.map(item => {
+        const diff = item.maxWeight - item.firstWeight;
+        const diffBadge = diff > 0
+          ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">+${diff}kg 성장</span>`
+          : `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">누적 ${item.totalSessions}회 수행</span>`;
+
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <h4 class="text-sm font-extrabold text-slate-900 leading-snug">${escapeHtml(item.name)}</h4>
+              ${diffBadge}
+            </div>
+            <div class="flex items-baseline justify-between pt-1">
+              <div>
+                <span class="text-xs text-slate-400 block">최고 중량 / 기록</span>
+                <span class="text-xl font-extrabold text-indigo-600">
+                  ${item.maxWeight > 0 ? `${item.maxWeight}kg` : `${item.maxReps}${item.unit}`}
+                </span>
+              </div>
+              <div class="text-right">
+                <span class="text-[11px] text-slate-400 block">달성일</span>
+                <span class="text-xs font-semibold text-slate-600">${item.maxWeightDate}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 6. 기록 모달 제어 & 22종 원클릭 추가 칩
+    // =========================================================================
+    const QUICK_PICK_GROUPS = [
+      { code: 'UPPER', label: '💪 상체', head: 'text-indigo-700', chip: 'hover:border-indigo-500 hover:bg-indigo-50' },
+      { code: 'LOWER', label: '🦵 하체', head: 'text-emerald-700', chip: 'hover:border-emerald-500 hover:bg-emerald-50' },
+      { code: 'CORE', label: '🔥 뱃살', head: 'text-rose-600', chip: 'hover:border-rose-500 hover:bg-rose-50' }
+    ];
+
+    function renderQuickPickChips() {
+      const container = document.getElementById('quick-pick-chips');
+      if (!container) return;
+      container.innerHTML = QUICK_PICK_GROUPS.map(g => {
+        const chips = QUICK_PICK_EXERCISES
+          .map((ex, idx) => ({ ex, idx }))
+          .filter(o => o.ex.cat === g.code)
+          .map(o => `
+            <button type="button" onclick="quickAddExercise(${o.idx})" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-white border border-slate-200 ${g.chip} text-slate-700 transition cursor-pointer">
+              + ${escapeHtml(o.ex.name)}
+            </button>`).join('');
+        return `
+          <div class="w-full">
+            <div class="text-[11px] font-extrabold ${g.head} mb-1">${g.label}</div>
+            <div class="flex flex-wrap gap-1.5">${chips}</div>
+          </div>`;
+      }).join('');
+    }
+
+    function quickAddExercise(idx) {
+      const preset = QUICK_PICK_EXERCISES[idx];
+      if (!preset) return;
+      const cloned = getPlanned({ ...preset, completed: true }, getLastValueMap());
+      addExerciseRow(cloned);
+      showToast(`'${cloned.name}' 항목이 추가되었습니다.`);
+    }
+
+    // 종목별로 마지막에 저장한 입력값(무게·세트·목표횟수·단위)을 기억
+    function getLastValueMap() {
+      const map = {};
+      workoutRecords
+        .map((r, order) => ({ r, order }))
+        .sort((x, y) => x.r.date.localeCompare(y.r.date) || x.order - y.order)
+        .forEach(({ r }) => {
+          (r.exercises || []).forEach(e => {
+            if (!e.name) return;
+            map[e.name.trim()] = { weight: e.weight, sets: e.sets, reps: e.reps, unit: e.unit, completed: e.completed, date: r.date };
+          });
+        });
+      return map;
+    }
+
+    function applyLastValues(ex, lastMap) {
+      const last = lastMap[(ex.name || '').trim()];
+      if (!last) return ex;
+      const unit = last.unit || ex.unit || '회';
+      const w = Number(last.weight) || 0;
+      const dateTxt = (last.date || '').slice(5).replace('-', '/');
+      let info = w > 0
+        ? `지난번 ${w}kg × ${last.sets}세트 × ${last.reps}${unit} (${dateTxt})`
+        : `지난번 ${last.sets}세트 × ${last.reps}${unit} (${dateTxt})`;
+      if (last.completed) {
+        if (w > 0 && unit !== '초') {
+          info += ` · 모든 세트를 목표 횟수로 채웠다면 +${w <= 10 ? 1 : 2.5}kg 도전!`;
+        } else {
+          info += ` · 여유 있었다면 ${unit === '초' ? '5~10초' : '1~2회'} 늘려보세요!`;
+        }
+      }
+      return {
+        ...ex,
+        weight: last.weight ?? ex.weight,
+        sets: last.sets ?? ex.sets,
+        reps: last.reps ?? ex.reps,
+        unit: last.unit || ex.unit,
+        lastInfo: info
+      };
+    }
+
+    function openRecordModal(dateOverride, routineCodeOverride) {
+      document.getElementById('edit-record-id').value = '';
+      document.getElementById('modal-title').textContent = '오늘 운동 기록 입력';
+
+      const targetDate = dateOverride || selectedDateStr || formatDateYMD(new Date());
+      document.getElementById('record-date').value = targetDate;
+      document.getElementById('record-walk').checked = true;
+      document.getElementById('record-note').value = '';
+
+      let targetCode = routineCodeOverride && routineCodeOverride !== 'ALL'
+        ? routineCodeOverride
+        : getRoutineCodeByDate(targetDate);
+
+      applyTemplate(targetCode);
+
+      const modal = document.getElementById('record-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function openEditModal(recordId) {
+      const rec = workoutRecords.find(r => r.id === recordId);
+      if (!rec) return;
+
+      document.getElementById('edit-record-id').value = rec.id;
+      document.getElementById('modal-title').textContent = '운동 기록 수정';
+      document.getElementById('record-date').value = rec.date;
+      document.getElementById('record-walk').checked = !!rec.walk;
+      document.getElementById('record-note').value = rec.note || '';
+      document.getElementById('record-routine-type').value = rec.routineType || 'CUSTOM';
+
+      highlightTemplateBtn(rec.routineType || 'CUSTOM');
+
+      const container = document.getElementById('exercise-rows-container');
+      container.innerHTML = '';
+      (rec.exercises || []).forEach(ex => addExerciseRow(ex));
+
+      const modal = document.getElementById('record-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeRecordModal() {
+      const modal = document.getElementById('record-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function highlightTemplateBtn(code) {
+      document.querySelectorAll('.tpl-btn').forEach(btn => {
+        btn.classList.remove('ring-2', 'ring-indigo-500', 'bg-indigo-50/40');
+      });
+      const activeBtn = document.getElementById(`tpl-btn-${code}`);
+      if (activeBtn) {
+        activeBtn.classList.add('ring-2', 'ring-indigo-500', 'bg-indigo-50/40');
+      }
+    }
+
+    function applyTemplate(code) {
+      document.getElementById('record-routine-type').value = code;
+      highlightTemplateBtn(code);
+
+      const container = document.getElementById('exercise-rows-container');
+      container.innerHTML = '';
+
+      const meta = ROUTINE_META[code] || ROUTINE_META.CUSTOM;
+      const lastMap = getLastValueMap();
+
+      meta.exercises.forEach(ex => {
+        addExerciseRow(getPlanned(ex, lastMap));
+      });
+
+      lucide.createIcons();
+    }
+
+    function addExerciseRow(data = { name: '', weight: 0, sets: 3, reps: 12, unit: '회', completed: true }) {
+      const container = document.getElementById('exercise-rows-container');
+      const row = document.createElement('div');
+      row.className = 'exercise-row p-3 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2';
+
+      row.innerHTML = `
+        <div class="flex items-center gap-2">
+          <input type="checkbox" class="ex-completed w-4 h-4 accent-indigo-600 rounded cursor-pointer shrink-0" ${data.completed ? 'checked' : ''} title="완료 체크" />
+          <input type="text" class="ex-name flex-1 bg-white px-3 py-1.5 rounded-lg border border-slate-300 text-xs sm:text-sm font-bold text-slate-800 focus:outline-none focus:border-indigo-500" placeholder="운동 종목명 입력" value="${escapeHtml(data.name || '')}" />
+          <button type="button" onclick="this.closest('.exercise-row').remove()" class="p-1.5 text-slate-400 hover:text-rose-600 rounded-lg cursor-pointer" title="종목 삭제">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2 pl-6">
+          <div class="flex items-center bg-white border border-slate-200 rounded-lg px-2.5 py-1.5">
+            <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">무게</span>
+            <input type="number" step="0.5" min="0" class="ex-weight w-full text-right text-xs sm:text-sm font-bold text-slate-800 focus:outline-none" value="${data.weight ?? 0}" />
+            <span class="text-[11px] text-slate-500 ml-1">kg</span>
+          </div>
+
+          <div class="flex items-center bg-white border border-slate-200 rounded-lg px-2.5 py-1.5">
+            <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">세트</span>
+            <input type="number" min="1" max="20" class="ex-sets w-full text-right text-xs sm:text-sm font-bold text-slate-800 focus:outline-none" value="${data.sets ?? 3}" />
+            <span class="text-[11px] text-slate-500 ml-1">세트</span>
+          </div>
+
+          <div class="flex items-center bg-white border border-slate-200 rounded-lg px-2.5 py-1.5">
+            <span class="text-[11px] text-slate-400 mr-1.5 shrink-0">목표</span>
+            <input type="number" min="1" max="300" class="ex-reps w-full text-right text-xs sm:text-sm font-bold text-slate-800 focus:outline-none" value="${data.reps ?? 12}" />
+            <select class="ex-unit text-[11px] text-slate-600 font-semibold bg-transparent ml-1 focus:outline-none cursor-pointer">
+              <option value="회" ${data.unit !== '초' ? 'selected' : ''}>회</option>
+              <option value="초" ${data.unit === '초' ? 'selected' : ''}>초</option>
+            </select>
+          </div>
+        </div>
+        ${data.lastInfo ? `<div class="pl-6 text-[11px] font-semibold text-indigo-600 leading-snug">📈 ${escapeHtml(data.lastInfo)}</div>` : ''}
+      `;
+
+      container.appendChild(row);
+      lucide.createIcons();
+    }
+
+    function saveWorkoutRecord() {
+      const dateVal = document.getElementById('record-date').value;
+      if (!dateVal) {
+        showToast('운동 날짜를 선택해 주세요.');
+        return;
+      }
+
+      const rows = document.querySelectorAll('#exercise-rows-container .exercise-row');
+      const exercises = [];
+
+      rows.forEach(row => {
+        const name = row.querySelector('.ex-name').value.trim();
+        if (!name) return;
+        exercises.push({
+          name,
+          weight: parseFloat(row.querySelector('.ex-weight').value) || 0,
+          sets: parseInt(row.querySelector('.ex-sets').value, 10) || 1,
+          reps: parseInt(row.querySelector('.ex-reps').value, 10) || 1,
+          unit: row.querySelector('.ex-unit').value || '회',
+          completed: row.querySelector('.ex-completed').checked
+        });
+      });
+
+      if (exercises.length === 0) {
+        showToast('최소 1개 이상의 운동 종목을 입력해 주세요.');
+        return;
+      }
+
+      const editId = document.getElementById('edit-record-id').value;
+      const recordData = {
+        id: editId || 'rec_' + Date.now(),
+        date: dateVal,
+        routineType: document.getElementById('record-routine-type').value || 'CUSTOM',
+        walk: document.getElementById('record-walk').checked,
+        note: document.getElementById('record-note').value.trim(),
+        exercises
+      };
+
+      if (editId) {
+        const idx = workoutRecords.findIndex(r => r.id === editId);
+        if (idx !== -1) workoutRecords[idx] = recordData;
+        showToast('운동 기록이 수정되었습니다.');
+      } else {
+        workoutRecords.push(recordData);
+        showToast('최종 결과가 저장되었습니다!');
+      }
+
+      let planCleared = false;
+      exercises.forEach(e => { if (planOverrides[e.name]) { delete planOverrides[e.name]; planCleared = true; } });
+      if (planCleared) savePlanOverrides();
+
+      saveRecordsToStorage();
+      selectedDateStr = dateVal;
+      const parsed = parseYMD(dateVal);
+      currentYear = parsed.getFullYear();
+      currentMonth = parsed.getMonth();
+
+      closeRecordModal();
+      refreshAllViews();
+      switchMainTab('tracker');
+    }
+
+    function deleteRecord(recordId) {
+      showConfirm('기록 삭제', '이 운동 기록을 정말 삭제하시겠습니까?', () => {
+        workoutRecords = workoutRecords.filter(r => r.id !== recordId);
+        saveRecordsToStorage();
+        refreshAllViews();
+        showToast('기록이 삭제되었습니다.');
+      });
+    }
+
+    // =========================================================================
+    // 7. 데이터 백업/복원
+    // =========================================================================
+    function exportData() {
+      const blob = new Blob([JSON.stringify(workoutRecords, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `workout-backup-${formatDateYMD(new Date())}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('백업 파일(JSON)이 다운로드되었습니다.');
+    }
+
+    function importData(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (!Array.isArray(parsed)) throw new Error('형식 오류');
+          workoutRecords = parsed;
+          saveRecordsToStorage();
+          refreshAllViews();
+          showToast('백업 데이터를 성공적으로 복원했습니다.');
+        } catch (err) {
+          showToast('올바른 JSON 백업 파일이 아닙니다.');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    function refreshAllViews() {
+      renderGuideCards();
+      renderDashboard();
+      renderCalendar();
+      renderHistory();
+      renderPRView();
+      lucide.createIcons();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadRecords();
+      renderQuickPickChips();
+      markTodayGuidePill();
+      selectGuideDay(getDefaultGuideDay());
+      renderDashboard();
+      renderCalendar();
+      renderHistory();
+      renderPRView();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
